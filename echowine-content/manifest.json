@@ -1,9 +1,9 @@
 {
- "version": 2026120901,
+ "version": 2026120902,
  "minApp": "1.6",
- "curriculum": "curriculum-2026120901.json",
- "sha256": "3d71642bad3cf00b392a3cb0a5189b876c775e748e5c5522fb9401bb330e74de",
- "bytes": 5011363,
+ "curriculum": "curriculum-2026120902.json",
+ "sha256": "29107dfb7435625e720a5e1d8d5cd6e2510ae5c0c262517b0ffee4564b06010d",
+ "bytes": 5309896,
  "essays": "essays.json",
- "notes": ""
+ "notes": "193 new Advanced theory questions (Italy, France, Spain, Austria, Greece, New World, spirits, cocktails, beer, sake). 36 new producers; profiles with sources for 74 producers and technical sheets for 140. Pichon Baron corrected (official plantings from pichonbaron.com)."
 }
