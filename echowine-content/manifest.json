@@ -1,9 +1,9 @@
 {
- "version": 2026120902,
+ "version": 2026120903,
  "minApp": "1.6",
- "curriculum": "curriculum-2026120902.json",
- "sha256": "29107dfb7435625e720a5e1d8d5cd6e2510ae5c0c262517b0ffee4564b06010d",
- "bytes": 5309896,
+ "curriculum": "curriculum-2026120903.json",
+ "sha256": "8170d9222992aca442451adb61d6592b5649bd15f3c1889104acbe1818656269",
+ "bytes": 6489611,
  "essays": "essays.json",
- "notes": "193 new Advanced theory questions (Italy, France, Spain, Austria, Greece, New World, spirits, cocktails, beer, sake). 36 new producers; profiles with sources for 74 producers and technical sheets for 140. Pichon Baron corrected (official plantings from pichonbaron.com)."
+ "notes": "744 wine cards with sourced facts (grapes, vineyard, élevage, alcohol, tasting notes), linked to producers. 11 new producers and new profile facts for many others."
 }
