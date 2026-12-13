@@ -1,9 +1,9 @@
 {
- "version": 2026121301,
+ "version": 2026121302,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121301.json",
- "sha256": "a7316b45bd8ea76bd8b22422a9042ddc64bda0239253177df38844ea63d9ed18",
- "bytes": 6503143,
+ "curriculum": "curriculum-2026121302.json",
+ "sha256": "779a350a04a08d6338f011c6271fc5a627aeede243f7813bb59eefd5ed9a2db5",
+ "bytes": 6512376,
  "essays": "essays.json",
- "notes": "France list, order and match pack for the Advanced theory exam: 19 new recall cards (Saint-Émilion 2022, Sauternes, Graves, Champagne grand crus and grapes, the 18 Rhône crus, Châteauneuf, Muscadet crus communaux, Savennières, Alsace grand cru rules, Vosne, Gevrey, Montrachet, Corton-Charlemagne, Côte Chalonnaise, Bandol) and 8 new order/match drills, each with an official or primary source."
+ "notes": "Italy and Germany list, order and match pack: 10 new recall cards (Barolo communes, Chianti Classico UGAs and Gran Selezione, Chianti subzones, Brunello, Vino Nobile Pieve, Amarone, Franciacorta, Etna, Germany's 13 regions, VDP) and 6 new order/match drills, each with a source. Includes the France pack of 13 Dec 2026."
 }
