@@ -1,9 +1,9 @@
 {
- "version": 2026120903,
+ "version": 2026121301,
  "minApp": "1.6",
- "curriculum": "curriculum-2026120903.json",
- "sha256": "8170d9222992aca442451adb61d6592b5649bd15f3c1889104acbe1818656269",
- "bytes": 6489611,
+ "curriculum": "curriculum-2026121301.json",
+ "sha256": "a7316b45bd8ea76bd8b22422a9042ddc64bda0239253177df38844ea63d9ed18",
+ "bytes": 6503143,
  "essays": "essays.json",
- "notes": "744 wine cards with sourced facts (grapes, vineyard, élevage, alcohol, tasting notes), linked to producers. 11 new producers and new profile facts for many others."
+ "notes": "France list, order and match pack for the Advanced theory exam: 19 new recall cards (Saint-Émilion 2022, Sauternes, Graves, Champagne grand crus and grapes, the 18 Rhône crus, Châteauneuf, Muscadet crus communaux, Savennières, Alsace grand cru rules, Vosne, Gevrey, Montrachet, Corton-Charlemagne, Côte Chalonnaise, Bandol) and 8 new order/match drills, each with an official or primary source."
 }
