@@ -1,5 +1,5 @@
 {
- "version": 2026121503,
+ "version": 2026121504,
  "essays": [
   {
    "id": "burgundy",
@@ -15227,6 +15227,1129 @@
     },
     {
      "t": 302.18,
+     "title": "In closing"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "adv-laws",
+   "title": "Wine Laws & Labels · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "laws",
+   "video": "essays/adv-laws.mp4",
+   "duration": 260.72,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.34,
+     "e": 3.5,
+     "t": "Let me tell you how to read a wine label like a lawyer."
+    },
+    {
+     "s": 3.99,
+     "e": 10.71,
+     "t": "Every word on it is a promise, and the Advanced exam wants the numbers behind each promise."
+    },
+    {
+     "s": 10.87,
+     "e": 12.5,
+     "t": "Start in Europe."
+    },
+    {
+     "s": 12.67,
+     "e": 15.41,
+     "t": "The big idea is protected origin."
+    },
+    {
+     "s": 15.63,
+     "e": 21.12,
+     "t": "A PDO, a protected designation of origin, is the tight category,"
+    },
+    {
+     "s": 21.12,
+     "e": 23.51,
+     "t": "and a PGI is the wider one."
+    },
+    {
+     "s": 23.51,
+     "e": 27.18,
+     "t": "France calls its top level AOP or AOC."
+    },
+    {
+     "s": 27.18,
+     "e": 31.39,
+     "t": "Italy has DOCG, DOC and IGT."
+    },
+    {
+     "s": 31.78,
+     "e": 38.02,
+     "t": "And Spain puts two regions above the rest, the DOCa, held only by Rioja and Priorat."
+    },
+    {
+     "s": 38.02,
+     "e": 44.26,
+     "t": "Spain also has the Vino de Pago, a single estate with its own appellation."
+    },
+    {
+     "s": 44.83,
+     "e": 49.96,
+     "t": "Since the eighth of December 2023, every EU wine label must show the energy"
+    },
+    {
+     "s": 49.96,
+     "e": 54.94,
+     "t": "value and the allergens on the bottle itself, while the full list of ingredients"
+    },
+    {
+     "s": 54.94,
+     "e": 57.46,
+     "t": "may sit behind a QR code."
+    },
+    {
+     "s": 57.93,
+     "e": 62.0,
+     "t": "In Burgundy, the ladder has four steps: regional, village,"
+    },
+    {
+     "s": 62.0,
+     "e": 64.48,
+     "t": "premier cru and grand cru."
+    },
+    {
+     "s": 64.72,
+     "e": 70.43,
+     "t": "There are thirty-three grand crus, thirty-two in the Côte d'Or plus Chablis Grand Cru."
+    },
+    {
+     "s": 70.9,
+     "e": 75.79,
+     "t": "Alsace has fifty-one grand crus, mostly for Riesling, Gewurztraminer,"
+    },
+    {
+     "s": 75.79,
+     "e": 80.35,
+     "t": "Pinot Gris and Muscat, and Zotzenberg may also be Sylvaner."
+    },
+    {
+     "s": 81.64,
+     "e": 83.27,
+     "t": "Italy speaks in months."
+    },
+    {
+     "s": 83.27,
+     "e": 87.48,
+     "t": "Barolo needs thirty-eight months of ageing, eighteen in wood,"
+    },
+    {
+     "s": 87.48,
+     "e": 89.42,
+     "t": "and the Riserva sixty-two."
+    },
+    {
+     "s": 89.45,
+     "e": 94.23,
+     "t": "Barbaresco needs twenty-six months, nine in wood, and the Riserva fifty."
+    },
+    {
+     "s": 94.23,
+     "e": 98.43,
+     "t": "Brunello di Montalcino spends at least two years in wood,"
+    },
+    {
+     "s": 98.96,
+     "e": 103.29,
+     "t": "and it is released on the first of January of the fifth year after harvest."
+    },
+    {
+     "s": 104.16,
+     "e": 105.83,
+     "t": "Spain speaks in years."
+    },
+    {
+     "s": 105.83,
+     "e": 110.96,
+     "t": "In Rioja, a red Crianza needs two years, one of them in oak."
+    },
+    {
+     "s": 111.05,
+     "e": 115.64,
+     "t": "A Reserva needs three years, with one in oak and six months in bottle."
+    },
+    {
+     "s": 115.64,
+     "e": 121.12,
+     "t": "A Gran Reserva needs five years, two in oak and two in bottle."
+    },
+    {
+     "s": 121.65,
+     "e": 123.35,
+     "t": "Germany is different."
+    },
+    {
+     "s": 123.52,
+     "e": 127.98,
+     "t": "The Prädikat measures ripeness at harvest, not sweetness in the glass."
+    },
+    {
+     "s": 128.31,
+     "e": 133.58,
+     "t": "From Kabinett to Spätlese, Auslese, Beerenauslese and Trockenbeerenauslese,"
+    },
+    {
+     "s": 133.58,
+     "e": 135.74,
+     "t": "the grapes only get riper."
+    },
+    {
+     "s": 135.84,
+     "e": 139.14,
+     "t": "A Beerenauslese needs at least one hundred ten degrees Oechsle,"
+    },
+    {
+     "s": 139.14,
+     "e": 142.31,
+     "t": "and a Trockenbeerenauslese one hundred fifty."
+    },
+    {
+     "s": 142.31,
+     "e": 147.83,
+     "t": "Eiswein needs Beerenauslese ripeness, picked at minus seven degrees or colder."
+    },
+    {
+     "s": 148.27,
+     "e": 150.69,
+     "t": "And Prädikat wine may never be chaptalised."
+    },
+    {
+     "s": 150.69,
+     "e": 157.2,
+     "t": "Germany also has a new origin pyramid, mandatory from the 2026 vintage."
+    },
+    {
+     "s": 157.55,
+     "e": 161.49,
+     "t": "A Grosslage name must now carry the word Region in front of it,"
+    },
+    {
+     "s": 161.58,
+     "e": 165.59,
+     "t": "and a Grosses Gewächs is limited to fifty hectoliters per hectare."
+    },
+    {
+     "s": 166.51,
+     "e": 169.24,
+     "t": "Austria measures the must in KMW."
+    },
+    {
+     "s": 169.24,
+     "e": 175.63,
+     "t": "Spätlese needs nineteen, Auslese twenty-one, Beerenauslese twenty-five and"
+    },
+    {
+     "s": 175.63,
+     "e": 177.74,
+     "t": "Trockenbeerenauslese thirty."
+    },
+    {
+     "s": 177.87,
+     "e": 182.95,
+     "t": "In the Wachau, Steinfeder stops at eleven and a half percent alcohol,"
+    },
+    {
+     "s": 182.95,
+     "e": 187.43,
+     "t": "Federspiel runs up to twelve and a half, and Smaragd goes above it."
+    },
+    {
+     "s": 187.83,
+     "e": 194.21,
+     "t": "Austria now has eighteen DACs, and the first was Weinviertel, in 2003."
+    },
+    {
+     "s": 195.21,
+     "e": 199.47,
+     "t": "Now the New World, where the label is a set of percentages."
+    },
+    {
+     "s": 199.47,
+     "e": 204.64,
+     "t": "In the United States, a grape name needs seventy-five percent of that grape."
+    },
+    {
+     "s": 204.64,
+     "e": 210.63,
+     "t": "An AVA needs eighty-five percent from that AVA, and a vintage with an AVA"
+    },
+    {
+     "s": 210.63,
+     "e": 212.22,
+     "t": "needs ninety-five."
+    },
+    {
+     "s": 212.43,
+     "e": 216.76,
+     "t": "Oregon asks for ninety percent for most varietals, like Pinot Noir."
+    },
+    {
+     "s": 216.76,
+     "e": 223.1,
+     "t": "Australia, New Zealand and South Africa use eighty-five percent for variety,"
+    },
+    {
+     "s": 223.1,
+     "e": 228.92,
+     "t": "vintage and origin, and in South Africa a Wine of Origin area means every"
+    },
+    {
+     "s": 228.92,
+     "e": 230.68,
+     "t": "grape comes from there."
+    },
+    {
+     "s": 231.12,
+     "e": 235.03,
+     "t": "Chile asks for seventy-five percent of the named grape."
+    },
+    {
+     "s": 235.23,
+     "e": 239.39,
+     "t": "And Canadian Icewine must be picked naturally frozen on the vine,"
+    },
+    {
+     "s": 239.43,
+     "e": 244.12,
+     "t": "at minus eight degrees or colder, after the fifteenth of November."
+    },
+    {
+     "s": 245.02,
+     "e": 248.08,
+     "t": "So read every label as a set of numbers."
+    },
+    {
+     "s": 248.16,
+     "e": 251.63,
+     "t": "Seventy-five, eighty-five, ninety-five."
+    },
+    {
+     "s": 251.63,
+     "e": 253.77,
+     "t": "Thirty-eight and sixty-two."
+    },
+    {
+     "s": 253.91,
+     "e": 257.19,
+     "t": "One hundred ten and one hundred fifty."
+    },
+    {
+     "s": 257.51,
+     "e": 260.19,
+     "t": "When you know the number, you know the promise."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 10.72,
+     "title": "Europe · Protected origin"
+    },
+    {
+     "t": 57.78,
+     "title": "Burgundy and Alsace · The ladder"
+    },
+    {
+     "t": 81.49,
+     "title": "Italy · Italy speaks in months"
+    },
+    {
+     "t": 104.01,
+     "title": "Rioja · Spain speaks in years"
+    },
+    {
+     "t": 121.5,
+     "title": "Germany · Ripeness, not sweetness"
+    },
+    {
+     "t": 166.36,
+     "title": "Austria · Must weight in KMW"
+    },
+    {
+     "t": 195.06,
+     "title": "The New World · A set of percentages"
+    },
+    {
+     "t": 244.87,
+     "title": "In closing"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "adv-fortified",
+   "title": "Fortified & Aromatized · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "fortified",
+   "video": "essays/adv-fortified.mp4",
+   "duration": 289.18,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.31,
+     "e": 2.78,
+     "t": "Let me tell you about the strong wines."
+    },
+    {
+     "s": 3.14,
+     "e": 7.9,
+     "t": "They all begin with one decision: when to add the spirit."
+    },
+    {
+     "s": 8.23,
+     "e": 13.12,
+     "t": "Add it during fermentation, and natural sugar stays in the wine."
+    },
+    {
+     "s": 13.6,
+     "e": 16.67,
+     "t": "Add it after, and the wine is dry."
+    },
+    {
+     "s": 17.91,
+     "e": 18.86,
+     "t": "We start with Port."
+    },
+    {
+     "s": 18.86,
+     "e": 23.61,
+     "t": "The order is harvest, treading and fermentation, drawing off,"
+    },
+    {
+     "s": 23.61,
+     "e": 29.22,
+     "t": "fortification, a winter rest, the spring selection and then ageing."
+    },
+    {
+     "s": 29.77,
+     "e": 36.8,
+     "t": "The spirit, aguardente, is about seventy-seven percent, and it stops the fermentation."
+    },
+    {
+     "s": 37.19,
+     "e": 41.43,
+     "t": "In the Douro, the vineyards are graded for Port with letters,"
+    },
+    {
+     "s": 41.43,
+     "e": 44.78,
+     "t": "from A, the best, down to F."
+    },
+    {
+     "s": 45.0,
+     "e": 49.7,
+     "t": "And the wines traditionally age in the lodges of Vila Nova de Gaia."
+    },
+    {
+     "s": 50.61,
+     "e": 52.68,
+     "t": "Port has two families."
+    },
+    {
+     "s": 52.92,
+     "e": 55.52,
+     "t": "The ruby styles mature in bottle."
+    },
+    {
+     "s": 55.52,
+     "e": 60.15,
+     "t": "Vintage Port is bottled two to three years after the harvest,"
+    },
+    {
+     "s": 60.31,
+     "e": 64.28,
+     "t": "and each shipper decides alone whether to declare a year,"
+    },
+    {
+     "s": 64.28,
+     "e": 66.57,
+     "t": "in the second year after the harvest."
+    },
+    {
+     "s": 67.37,
+     "e": 71.62,
+     "t": "A Late Bottled Vintage spends four to six years in wood."
+    },
+    {
+     "s": 71.72,
+     "e": 76.23,
+     "t": "A Crusted Port rests at least three years in bottle before sale."
+    },
+    {
+     "s": 76.53,
+     "e": 80.78,
+     "t": "And Quinta do Noval Nacional comes from ungrafted vines."
+    },
+    {
+     "s": 80.95,
+     "e": 83.57,
+     "t": "The tawny styles mature in wood."
+    },
+    {
+     "s": 83.91,
+     "e": 88.98,
+     "t": "The age indications are ten, twenty, thirty and forty years,"
+    },
+    {
+     "s": 88.99,
+     "e": 90.77,
+     "t": "and there is no fifteen."
+    },
+    {
+     "s": 90.96,
+     "e": 96.48,
+     "t": "A Colheita is a tawny from one harvest, aged at least seven years in wood."
+    },
+    {
+     "s": 97.61,
+     "e": 102.73,
+     "t": "Now Sherry, which is fortified after fermentation, from Palomino."
+    },
+    {
+     "s": 103.05,
+     "e": 108.12,
+     "t": "The wine must age at least two years, in the criaderas and solera system."
+    },
+    {
+     "s": 108.45,
+     "e": 113.25,
+     "t": "A future Fino is fortified to about fifteen percent, so the flor,"
+    },
+    {
+     "s": 113.25,
+     "e": 116.12,
+     "t": "a veil of yeast, can grow and protect it."
+    },
+    {
+     "s": 116.12,
+     "e": 121.87,
+     "t": "Manzanilla is the same idea, but it must age in Sanlúcar de Barrameda."
+    },
+    {
+     "s": 121.93,
+     "e": 126.82,
+     "t": "Amontillado starts under flor and then ages with oxygen."
+    },
+    {
+     "s": 127.04,
+     "e": 132.55,
+     "t": "Oloroso is fortified to about seventeen percent, so flor cannot grow,"
+    },
+    {
+     "s": 132.55,
+     "e": 135.47,
+     "t": "and it ages with oxygen from the start."
+    },
+    {
+     "s": 135.93,
+     "e": 139.74,
+     "t": "Palo Cortado begins like a Fino and develops like an Oloroso."
+    },
+    {
+     "s": 139.74,
+     "e": 145.19,
+     "t": "Pedro Ximénez comes from sun-dried grapes, with at least two hundred twelve"
+    },
+    {
+     "s": 145.19,
+     "e": 149.32,
+     "t": "grams of sugar per liter by law, and usually far more."
+    },
+    {
+     "s": 149.8,
+     "e": 154.44,
+     "t": "And on the label, VORS means an average age of more than thirty years."
+    },
+    {
+     "s": 154.83,
+     "e": 155.41,
+     "t": "Then Madeira."
+    },
+    {
+     "s": 155.41,
+     "e": 160.8,
+     "t": "Tinta Negra makes about ninety percent of it, and it can be any sweetness."
+    },
+    {
+     "s": 161.11,
+     "e": 165.14,
+     "t": "The noble grapes, from driest to sweetest, are Sercial, Verdelho,"
+    },
+    {
+     "s": 165.14,
+     "e": 171.57,
+     "t": "Boal and Malvasia, and a varietal Madeira needs eighty-five percent of the named grape."
+    },
+    {
+     "s": 172.0,
+     "e": 178.49,
+     "t": "The wine is heated in tanks, estufagem, or aged slowly in warm lofts, canteiro."
+    },
+    {
+     "s": 178.87,
+     "e": 183.38,
+     "t": "A Colheita needs five years in cask, and a Frasqueira twenty."
+    },
+    {
+     "s": 183.69,
+     "e": 186.47,
+     "t": "France makes the vins doux naturels."
+    },
+    {
+     "s": 186.75,
+     "e": 190.8,
+     "t": "The spirit is added during fermentation, a step called mutage."
+    },
+    {
+     "s": 190.8,
+     "e": 195.72,
+     "t": "Banyuls, Maury and Rivesaltes are the great names, and Banyuls shares its"
+    },
+    {
+     "s": 195.72,
+     "e": 198.02,
+     "t": "vineyards with the dry wines of Collioure."
+    },
+    {
+     "s": 198.02,
+     "e": 202.55,
+     "t": "Banyuls Grand Cru needs at least thirty months in wood."
+    },
+    {
+     "s": 203.09,
+     "e": 206.36,
+     "t": "Around the Mediterranean and beyond, the list grows."
+    },
+    {
+     "s": 206.36,
+     "e": 211.36,
+     "t": "Marsala Vergine is dry and solera-aged for at least five years."
+    },
+    {
+     "s": 211.61,
+     "e": 215.38,
+     "t": "Moscatel de Setúbal is fortified Muscat of Alexandria."
+    },
+    {
+     "s": 215.38,
+     "e": 221.0,
+     "t": "Commandaria, from Cyprus, is made from sun-dried Xynisteri and Mavro,"
+    },
+    {
+     "s": 221.0,
+     "e": 222.76,
+     "t": "in fourteen villages."
+    },
+    {
+     "s": 222.84,
+     "e": 227.34,
+     "t": "In Australia, Rutherglen Muscat comes from a red-skinned Muscat,"
+    },
+    {
+     "s": 227.34,
+     "e": 233.84,
+     "t": "and since 1995 it has four tiers: Rutherglen, Classic, Grand and Rare."
+    },
+    {
+     "s": 233.84,
+     "e": 237.63,
+     "t": "A Rare is usually more than twenty years old on average."
+    },
+    {
+     "s": 237.75,
+     "e": 242.57,
+     "t": "And in France, Pineau des Charentes is grape must blended with Cognac,"
+    },
+    {
+     "s": 242.57,
+     "e": 245.61,
+     "t": "while Floc de Gascogne uses Armagnac."
+    },
+    {
+     "s": 245.75,
+     "e": 248.29,
+     "t": "Finally, the aromatized wines."
+    },
+    {
+     "s": 248.29,
+     "e": 252.61,
+     "t": "In the EU, they must be at least seventy-five percent wine."
+    },
+    {
+     "s": 252.62,
+     "e": 256.61,
+     "t": "Vermouth takes its main flavour from Artemisia, wormwood."
+    },
+    {
+     "s": 256.61,
+     "e": 261.75,
+     "t": "Vermouth di Torino may be made anywhere in Piedmont, at sixteen to just"
+    },
+    {
+     "s": 261.75,
+     "e": 267.6,
+     "t": "under twenty-two percent, and the Superiore needs at least half Piedmont wine."
+    },
+    {
+     "s": 267.85,
+     "e": 272.61,
+     "t": "And Lillet, from Podensac south of Bordeaux, began as a quinquina,"
+    },
+    {
+     "s": 272.61,
+     "e": 274.58,
+     "t": "flavoured with quinine."
+    },
+    {
+     "s": 275.04,
+     "e": 277.72,
+     "t": "So remember the strong wines by their numbers."
+    },
+    {
+     "s": 277.72,
+     "e": 279.84,
+     "t": "Seventy-seven percent spirit for Port."
+    },
+    {
+     "s": 279.84,
+     "e": 282.06,
+     "t": "Fifteen and seventeen for Sherry."
+    },
+    {
+     "s": 282.06,
+     "e": 286.71,
+     "t": "Seven years for a Colheita Port, twenty for a Frasqueira."
+    },
+    {
+     "s": 286.71,
+     "e": 288.94,
+     "t": "That is where the strength is shaped."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 17.76,
+     "title": "Port · How Port is made"
+    },
+    {
+     "t": 50.46,
+     "title": "Port · Ruby and tawny"
+    },
+    {
+     "t": 97.46,
+     "title": "Sherry · Flor or oxygen"
+    },
+    {
+     "t": 154.68,
+     "title": "Madeira · Driest to sweetest"
+    },
+    {
+     "t": 183.54,
+     "title": "France · Vins doux naturels"
+    },
+    {
+     "t": 202.94,
+     "title": "Beyond · Around the Mediterranean and beyond"
+    },
+    {
+     "t": 245.6,
+     "title": "Aromatized · Wine with botanicals"
+    },
+    {
+     "t": 274.89,
+     "title": "In closing"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "adv-sparkling",
+   "title": "The Sparkling World · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "sparkling",
+   "video": "essays/adv-sparkling.mp4",
+   "duration": 267.01,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.0,
+     "e": 2.11,
+     "t": "Let me tell you about the bubbles."
+    },
+    {
+     "s": 2.11,
+     "e": 6.53,
+     "t": "Not only Champagne, but every place that puts a second fermentation in a"
+    },
+    {
+     "s": 6.53,
+     "e": 11.06,
+     "t": "bottle or a tank, and the rules that make each one different."
+    },
+    {
+     "s": 11.59,
+     "e": 13.39,
+     "t": "We start in Champagne."
+    },
+    {
+     "s": 13.39,
+     "e": 18.76,
+     "t": "The appellation covers about three hundred fifty-seven villages in five départements."
+    },
+    {
+     "s": 19.07,
+     "e": 22.79,
+     "t": "The main grapes are Chardonnay, Pinot Noir and Meunier."
+    },
+    {
+     "s": 22.79,
+     "e": 28.18,
+     "t": "In 2025 the rules added Chardonnay Rose, a pink-skinned Chardonnay,"
+    },
+    {
+     "s": 28.18,
+     "e": 31.9,
+     "t": "and Voltis, a variety for a warmer climate."
+    },
+    {
+     "s": 32.06,
+     "e": 36.82,
+     "t": "The press is strict: one hundred two liters of juice from one hundred sixty"
+    },
+    {
+     "s": 36.82,
+     "e": 38.48,
+     "t": "kilos of grapes."
+    },
+    {
+     "s": 38.53,
+     "e": 42.78,
+     "t": "From four thousand kilos come twenty point five hectoliters of cuvée and"
+    },
+    {
+     "s": 42.78,
+     "e": 48.23,
+     "t": "five of taille, and the last pressing, the rebêche, may only be distilled."
+    },
+    {
+     "s": 49.1,
+     "e": 50.77,
+     "t": "The method has a clear order."
+    },
+    {
+     "s": 50.77,
+     "e": 55.61,
+     "t": "Pressing, settling, the first fermentations, the blend, the tirage,"
+    },
+    {
+     "s": 55.61,
+     "e": 59.84,
+     "t": "the second fermentation in bottle, then remuage, disgorgement,"
+    },
+    {
+     "s": 59.84,
+     "e": 64.19,
+     "t": "dosage, and finally the cork and the wire cage."
+    },
+    {
+     "s": 64.4,
+     "e": 68.84,
+     "t": "Non-vintage Champagne needs fifteen months, twelve of them on the lees,"
+    },
+    {
+     "s": 68.84,
+     "e": 71.39,
+     "t": "and vintage Champagne three years."
+    },
+    {
+     "s": 71.75,
+     "e": 76.54,
+     "t": "On a label, RM means a grower who makes Champagne from its own grapes."
+    },
+    {
+     "s": 77.03,
+     "e": 81.56,
+     "t": "The old pricing ladder, the échelle des crus, ended in 2010,"
+    },
+    {
+     "s": 81.56,
+     "e": 83.28,
+     "t": "but the words grand cru stayed."
+    },
+    {
+     "s": 83.28,
+     "e": 88.39,
+     "t": "Ambonnay, Avize, Aÿ and Beaumont-sur-Vesle are grand cru villages."
+    },
+    {
+     "s": 88.39,
+     "e": 90.53,
+     "t": "Reims and Épernay are not."
+    },
+    {
+     "s": 91.42,
+     "e": 96.36,
+     "t": "And since 2015, the hillsides, houses and cellars of Champagne are on the"
+    },
+    {
+     "s": 96.36,
+     "e": 98.53,
+     "t": "UNESCO World Heritage list."
+    },
+    {
+     "s": 99.41,
+     "e": 103.67,
+     "t": "Now the sweetness words, from driest to sweetest: Brut Nature,"
+    },
+    {
+     "s": 103.67,
+     "e": 107.74,
+     "t": "Extra Brut, Brut, Extra Dry, Sec, Demi-Sec and Doux."
+    },
+    {
+     "s": 107.74,
+     "e": 111.92,
+     "t": "Brut Nature means under three grams of sugar and no dosage."
+    },
+    {
+     "s": 111.93,
+     "e": 116.1,
+     "t": "And remember the trap: Extra Dry is sweeter than Brut."
+    },
+    {
+     "s": 117.08,
+     "e": 118.93,
+     "t": "The rest of France makes Crémant."
+    },
+    {
+     "s": 118.93,
+     "e": 123.4,
+     "t": "Crémant d'Alsace needs nine months on the lees and twelve months from tirage"
+    },
+    {
+     "s": 123.4,
+     "e": 127.71,
+     "t": "before sale, and its rosé must be one hundred percent Pinot Noir."
+    },
+    {
+     "s": 127.71,
+     "e": 131.57,
+     "t": "Crémant de Bourgogne also needs nine months on the lees."
+    },
+    {
+     "s": 131.76,
+     "e": 135.31,
+     "t": "In Limoux, Blanquette is made mainly from Mauzac."
+    },
+    {
+     "s": 135.31,
+     "e": 139.73,
+     "t": "And in the Rhône, Clairette de Die Méthode Dioise Ancestrale is sweet and"
+    },
+    {
+     "s": 139.73,
+     "e": 144.43,
+     "t": "gently sparkling, from a single fermentation finished in the bottle."
+    },
+    {
+     "s": 144.65,
+     "e": 147.97,
+     "t": "In Spain, Cava changed its ladder in 2020."
+    },
+    {
+     "s": 147.97,
+     "e": 153.67,
+     "t": "Cava de Guarda needs nine months, Reserva eighteen, Gran Reserva thirty,"
+    },
+    {
+     "s": 153.67,
+     "e": 156.7,
+     "t": "and Cava de Paraje Calificado thirty-six."
+    },
+    {
+     "s": 156.7,
+     "e": 162.27,
+     "t": "Gran Reserva and Paraje may only be Brut Nature, Extra Brut or Brut,"
+    },
+    {
+     "s": 162.27,
+     "e": 166.81,
+     "t": "and after five new sites in 2026 there are fifteen Parajes."
+    },
+    {
+     "s": 166.81,
+     "e": 170.55,
+     "t": "Comtats de Barcelona is one of the four Cava zones."
+    },
+    {
+     "s": 170.79,
+     "e": 176.68,
+     "t": "And in 2019, a group of Penedès producers left the Cava DO to form Corpinnat."
+    },
+    {
+     "s": 177.03,
+     "e": 183.48,
+     "t": "In Italy, Franciacorta uses Chardonnay, Pinot Bianco, Pinot Nero and Erbamat."
+    },
+    {
+     "s": 183.49,
+     "e": 188.8,
+     "t": "Non-vintage needs eighteen months on the lees, Millesimato thirty and Riserva sixty."
+    },
+    {
+     "s": 188.8,
+     "e": 195.27,
+     "t": "Satèn is white grapes only, under five atmospheres, with twenty-four months on the lees."
+    },
+    {
+     "s": 195.52,
+     "e": 200.0,
+     "t": "Trento DOC is traditional-method sparkling wine from the mountains."
+    },
+    {
+     "s": 200.07,
+     "e": 202.23,
+     "t": "Prosecco is made in tanks."
+    },
+    {
+     "s": 202.23,
+     "e": 207.74,
+     "t": "Conegliano Valdobbiadene became DOCG in 2009, at least eighty-five percent"
+    },
+    {
+     "s": 207.74,
+     "e": 213.32,
+     "t": "Glera, with Cartizze at the top and the Rive from forty-three named places."
+    },
+    {
+     "s": 213.48,
+     "e": 219.18,
+     "t": "Prosecco DOC Rosé is Glera with ten to fifteen percent Pinot Nero,"
+    },
+    {
+     "s": 219.46,
+     "e": 221.61,
+     "t": "and it is always vintage-dated."
+    },
+    {
+     "s": 221.99,
+     "e": 226.96,
+     "t": "Asti is one tank fermentation, stopped early to keep its sweetness,"
+    },
+    {
+     "s": 226.96,
+     "e": 232.04,
+     "t": "while Moscato d'Asti is only lightly sparkling and lower in alcohol."
+    },
+    {
+     "s": 232.33,
+     "e": 232.95,
+     "t": "And England."
+    },
+    {
+     "s": 232.95,
+     "e": 235.83,
+     "t": "Southern England shares its chalk with Champagne."
+    },
+    {
+     "s": 235.83,
+     "e": 239.87,
+     "t": "English Sparkling Wine PDO needs nine months on the lees,"
+    },
+    {
+     "s": 239.87,
+     "e": 243.47,
+     "t": "and it even allows Pinot Noir Précoce."
+    },
+    {
+     "s": 243.78,
+     "e": 249.06,
+     "t": "The Sussex PDO, granted in 2022, asks for fifteen months on the lees and"
+    },
+    {
+     "s": 249.06,
+     "e": 250.56,
+     "t": "hand harvesting."
+    },
+    {
+     "s": 251.0,
+     "e": 253.03,
+     "t": "So remember the bubbles by their months."
+    },
+    {
+     "s": 253.03,
+     "e": 255.45,
+     "t": "Fifteen and thirty-six in Champagne."
+    },
+    {
+     "s": 255.45,
+     "e": 259.14,
+     "t": "Eighteen, thirty and sixty in Franciacorta."
+    },
+    {
+     "s": 259.14,
+     "e": 263.4,
+     "t": "Nine, eighteen, thirty and thirty-six in Cava."
+    },
+    {
+     "s": 263.55,
+     "e": 266.49,
+     "t": "That is how the sparkling world stays in your memory."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 11.44,
+     "title": "Champagne · The appellation"
+    },
+    {
+     "t": 48.95,
+     "title": "Champagne · The method"
+    },
+    {
+     "t": 99.26,
+     "title": "Sweetness · Driest to sweetest"
+    },
+    {
+     "t": 116.93,
+     "title": "France · Crémant and more"
+    },
+    {
+     "t": 144.5,
+     "title": "Cava · The new ladder (2020)"
+    },
+    {
+     "t": 176.88,
+     "title": "Italy · Franciacorta, Trento, Prosecco"
+    },
+    {
+     "t": 232.18,
+     "title": "England · Chalk and bubbles"
+    },
+    {
+     "t": 250.85,
      "title": "In closing"
     }
    ],
