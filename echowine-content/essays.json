@@ -1,5 +1,5 @@
 {
- "version": 2026121304,
+ "version": 2026121501,
  "essays": [
   {
    "id": "burgundy",
@@ -10923,7 +10923,7 @@
    "country": "Advanced · The details",
    "art": "terroir-fr-06",
    "video": "essays/adv-france.mp4",
-   "duration": 263.96,
+   "duration": 235.92,
    "free": false,
    "cues": [
     {
@@ -11220,26 +11220,6 @@
      "s": 231.83,
      "e": 234.52,
      "t": "That is how you show you truly know France."
-    },
-    {
-     "s": 236.02,
-     "e": 240.74,
-     "t": "Names to check when you listen: Serein, Grenouilles, Vaudésir,"
-    },
-    {
-     "s": 240.74,
-     "e": 246.41,
-     "t": "La Moutonne, Musigny, Ausone, Figeac, Ciron, Savennières,"
-    },
-    {
-     "s": 246.63,
-     "e": 257.9,
-     "t": "Coulée de Serrant, Quarts de Chaume, Les Bessards, Château-Grillet,"
-    },
-    {
-     "s": 257.9,
-     "e": 262.57,
-     "t": "Bellet, Folle Noire, Mauzac, Jurançon, Nielluccio, Sciaccarellu."
     }
    ],
    "chapters": [
@@ -11282,10 +11262,6 @@
     {
      "t": 218.4,
      "title": "In closing"
-    },
-    {
-     "t": 235.87,
-     "title": "Names to check"
     }
    ],
    "places": [
@@ -11412,7 +11388,7 @@
    "country": "Advanced · The details",
    "art": "terroir-it-05",
    "video": "essays/adv-italy.mp4",
-   "duration": 318.8,
+   "duration": 280.54,
    "free": false,
    "cues": [
     {
@@ -11744,36 +11720,6 @@
      "s": 277.29,
      "e": 280.51,
      "t": "That is how Italy stays in your memory."
-    },
-    {
-     "s": 280.64,
-     "e": 286.81,
-     "t": "Names to check when you listen: MGA, Cannubi, Brunate, Serralunga d'Alba,"
-    },
-    {
-     "s": 286.81,
-     "e": 292.47,
-     "t": "Gattinara, Spanna, Chiavennasca, Sforzato, Sfursat, Franciacorta,"
-    },
-    {
-     "s": 292.51,
-     "e": 298.37,
-     "t": "Satèn, Millesimato, Lugana, Turbiana, Garganega, Valdobbiadene,"
-    },
-    {
-     "s": 298.37,
-     "e": 304.72,
-     "t": "Cartizze, Rive, Gran Selezione, Panzano, Lamole, Pieve, Morellino,"
-    },
-    {
-     "s": 304.72,
-     "e": 311.24,
-     "t": "Sagrantino, Taurasi, Aglianico, Cirò, Gaglioppo, Nero di Troia,"
-    },
-    {
-     "s": 311.59,
-     "e": 318.78,
-     "t": "Nerello Mascalese, Carricante, Cerasuolo di Vittoria, Pantelleria, Zibibbo."
     }
    ],
    "chapters": [
@@ -11812,10 +11758,6 @@
     {
      "t": 265.74,
      "title": "In closing"
-    },
-    {
-     "t": 280.49,
-     "title": "Names to check"
     }
    ],
    "places": [
@@ -11972,7 +11914,7 @@
    "country": "Advanced · The details",
    "art": "terroir-es-07",
    "video": "essays/adv-iberia.mp4",
-   "duration": 330.0,
+   "duration": 265.72,
    "free": false,
    "cues": [
     {
@@ -12309,46 +12251,6 @@
      "s": 263.34,
      "e": 264.9,
      "t": "Those numbers are your map."
-    },
-    {
-     "s": 265.82,
-     "e": 272.6,
-     "t": "Names to check when you listen: DOCa, Viñedo Singular, Vino de Municipio,"
-    },
-    {
-     "s": 272.75,
-     "e": 279.13,
-     "t": "Cariñena, Penedès, Cava de Paraje Calificado, Corpinnat, Gramona,"
-    },
-    {
-     "s": 279.13,
-     "e": 285.12,
-     "t": "Mencía, Ribeira Sacra, Corullón, Álvaro Palacios, Valdeorras,"
-    },
-    {
-     "s": 285.12,
-     "e": 290.09,
-     "t": "Godello, Txakoli, Hondarrabi Zuri, Sanlúcar de Barrameda,"
-    },
-    {
-     "s": 290.63,
-     "e": 297.32,
-     "t": "Palo Cortado, Pedro Ximénez, VORS, Montilla-Moriles, Alvear,"
-    },
-    {
-     "s": 297.32,
-     "e": 303.63,
-     "t": "Quinta, Dão, Encruzado, Bairrada, Baga, Colares, Ramisco,"
-    },
-    {
-     "s": 303.97,
-     "e": 312.09,
-     "t": "Setúbal, Moscatel Roxo, Monção e Melgaço, Alvarinho, Sercial,"
-    },
-    {
-     "s": 312.39,
-     "e": 318.3,
-     "t": "Verdelho, Boal, Malvasia, Frasqueira, Garrafeira."
     }
    ],
    "chapters": [
@@ -12387,10 +12289,6 @@
     {
      "t": 248.78,
      "title": "In closing"
-    },
-    {
-     "t": 265.67,
-     "title": "Names to check"
     }
    ],
    "places": [
@@ -12481,7 +12379,7 @@
    "country": "Advanced · The details",
    "art": "terroir-de-05",
    "video": "essays/adv-germanic.mp4",
-   "duration": 292.68,
+   "duration": 249.35,
    "free": false,
    "cues": [
     {
@@ -12798,56 +12696,6 @@
      "s": 245.59,
      "e": 249.06,
      "t": "Learn the numbers, and the long words become easy."
-    },
-    {
-     "s": 249.45,
-     "e": 253.52,
-     "t": "Names to check when you listen: Spätburgunder, Kaiserstuhl,"
-    },
-    {
-     "s": 253.52,
-     "e": 257.67,
-     "t": "Muschelkalk, Bocksbeutel, Würzburger Stein, Württemberg, Trollinger,"
-    },
-    {
-     "s": 257.67,
-     "e": 261.56,
-     "t": "Lemberger, Spätlese, Beerenauslese, Trockenbeerenauslese,"
-    },
-    {
-     "s": 261.56,
-     "e": 266.18,
-     "t": "Oechsle, Grosses Gewächs, Ortswein, Erste Lage, Scharzhofberger,"
-    },
-    {
-     "s": 266.18,
-     "e": 270.43,
-     "t": "Maximin Grünhaus, Abtsberg, Roter Hang, Nierstein, Nackenheim,"
-    },
-    {
-     "s": 270.43,
-     "e": 274.56,
-     "t": "Wonnegau, Weinviertel, Heiligenstein, Steinfeder, Federspiel,"
-    },
-    {
-     "s": 274.56,
-     "e": 279.02,
-     "t": "Smaragd, Mittelburgenland, Leithaberg, Neusiedl, Ruster Ausbruch,"
-    },
-    {
-     "s": 279.02,
-     "e": 283.89,
-     "t": "KMW, Thermenregion, Zierfandler, Rotgipfler, Gumpoldskirchen,"
-    },
-    {
-     "s": 283.98,
-     "e": 288.4,
-     "t": "Südsteiermark, Morillon, Gelber Muskateller, Weststeiermark,"
-    },
-    {
-     "s": 288.4,
-     "e": 292.63,
-     "t": "Schilcher, Blauer Wildbacher, Wiener Gemischter Satz."
     }
    ],
    "chapters": [
@@ -12878,10 +12726,6 @@
     {
      "t": 232.7,
      "title": "In closing"
-    },
-    {
-     "t": 249.3,
-     "title": "Names to check"
     }
    ],
    "places": [
@@ -13026,7 +12870,7 @@
    "country": "Advanced · The details",
    "art": "terroir-sv-05",
    "video": "essays/adv-usa.mp4",
-   "duration": 312.0,
+   "duration": 264.08,
    "free": false,
    "cues": [
     {
@@ -13356,38 +13200,8 @@
     },
     {
      "s": 260.46,
-     "e": 264.18,
+     "e": 264.08,
      "t": "That is the American map."
-    },
-    {
-     "s": 264.18,
-     "e": 271.63,
-     "t": "Names to check when you listen: Viticultural, Meritage, Carneros,"
-    },
-    {
-     "s": 271.63,
-     "e": 280.71,
-     "t": "Calistoga, Stags Leap, Coombsville, To Kalon, Opus One, Rothschild,"
-    },
-    {
-     "s": 280.71,
-     "e": 289.57,
-     "t": "Rutherford, Tchelistcheff, Beaulieu, Stony Hill, Montelena,"
-    },
-    {
-     "s": 290.45,
-     "e": 298.97,
-     "t": "Mayacamas, Mount Veeder, Petaluma Gap, Fort Ross-Seaview,"
-    },
-    {
-     "s": 298.97,
-     "e": 302.11,
-     "t": "Littorai, Mendocino, Sta."
-    },
-    {
-     "s": 302.15,
-     "e": 307.06,
-     "t": "Rita Hills, Au Bon Climat, Clendenen,"
     }
    ],
    "chapters": [
@@ -13422,10 +13236,6 @@
     {
      "t": 245.72,
      "title": "In closing"
-    },
-    {
-     "t": 264.03,
-     "title": "Names to check"
     }
    ],
    "places": [
@@ -13594,7 +13404,7 @@
    "country": "Advanced · The details",
    "art": "terroir-au-05",
    "video": "essays/adv-south.mp4",
-   "duration": 362.0,
+   "duration": 255.62,
    "free": false,
    "cues": [
     {
@@ -13944,68 +13754,8 @@
     },
     {
      "s": 250.24,
-     "e": 254.91,
+     "e": 255.11,
      "t": "Know the structure, and every name finds its place."
-    },
-    {
-     "s": 255.72,
-     "e": 261.55,
-     "t": "Names to check when you listen: Label Integrity Program, Barossa,"
-    },
-    {
-     "s": 261.55,
-     "e": 265.75,
-     "t": "Eden Valley, Coonawarra, Padthaway, Wrattonbully, terra rossa,"
-    },
-    {
-     "s": 266.04,
-     "e": 269.71,
-     "t": "Semillon, Yarra, Mornington, Geelong, Macedon, Rutherglen,"
-    },
-    {
-     "s": 269.71,
-     "e": 274.31,
-     "t": "Topaque, Muscadelle, Frankland River, Wairau, Awatere, Cloudy Bay,"
-    },
-    {
-     "s": 274.78,
-     "e": 282.11,
-     "t": "Gibbston, Bannockburn, Bendigo, Alexandra, Felton Road, Waipara,"
-    },
-    {
-     "s": 282.12,
-     "e": 289.7,
-     "t": "Martinborough, Wairarapa, Gimblett Gravels, Entre Cordilleras,"
-    },
-    {
-     "s": 289.7,
-     "e": 296.3,
-     "t": "Pirque, Elqui, Limarí, Itata, Bío-Bío, País, Maule, Boursiquot,"
-    },
-    {
-     "s": 296.3,
-     "e": 302.68,
-     "t": "Carmenère, Luján de Cuyo, Paraje Altamira, Zuccardi, Piedra Infinita,"
-    },
-    {
-     "s": 302.68,
-     "e": 308.68,
-     "t": "Gualtallary, Tupungato, Adrianna, Calchaquí, Cafayate, Torrontés,"
-    },
-    {
-     "s": 308.96,
-     "e": 314.7,
-     "t": "Criolla Chica, Neuquén, Río Negro, Chubut, Vin de Constance,"
-    },
-    {
-     "s": 314.7,
-     "e": 320.2,
-     "t": "Klein Constantia, Frontignan, Swartland, Hemel-en-Aarde, Hamilton Russell,"
-    },
-    {
-     "s": 320.2,
-     "e": 354.71,
-     "t": "Elgin, Overberg, Simonsig, Kaapse Vonkel, Cap Classique, Pinotage, Cinsaut."
     }
    ],
    "chapters": [
@@ -14036,10 +13786,6 @@
     {
      "t": 241.22,
      "title": "In closing"
-    },
-    {
-     "t": 255.57,
-     "title": "Names to check"
     }
    ],
    "places": [
