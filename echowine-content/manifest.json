@@ -1,9 +1,9 @@
 {
- "version": 2026121302,
+ "version": 2026121501,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121302.json",
- "sha256": "779a350a04a08d6338f011c6271fc5a627aeede243f7813bb59eefd5ed9a2db5",
- "bytes": 6512376,
+ "curriculum": "curriculum-2026121501.json",
+ "sha256": "76447bb8a2e5a9a3dcdd9d30aded4bbe3c27eb1600e36ea44ae51f612c9ef2cf",
+ "bytes": 6512275,
  "essays": "essays.json",
- "notes": "Italy and Germany list, order and match pack: 10 new recall cards (Barolo communes, Chianti Classico UGAs and Gran Selezione, Chianti subzones, Brunello, Vino Nobile Pieve, Amarone, Franciacorta, Etna, Germany's 13 regions, VDP) and 6 new order/match drills, each with a source. Includes the France pack of 13 Dec 2026."
+ "notes": "Corrections: Chianti Classico Gran Selezione's 90% Sangiovese rule applies from the 2027 vintage (approved in 2021); vintage Champagne needs 36 months from tirage, at least 12 on the lees. Includes the Italy, Germany and France packs."
 }
