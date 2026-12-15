@@ -1,5 +1,5 @@
 {
- "version": 2026121501,
+ "version": 2026121502,
  "essays": [
   {
    "id": "burgundy",
@@ -14012,6 +14012,1225 @@
      "point": "elgin"
     }
    ]
+  },
+  {
+   "id": "adv-viticulture",
+   "title": "Viticulture · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "viticulture",
+   "video": "essays/adv-viticulture.mp4",
+   "duration": 309.91,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.0,
+     "e": 2.49,
+     "t": "Let me tell you about the vine itself."
+    },
+    {
+     "s": 2.82,
+     "e": 5.77,
+     "t": "Not the region, not the label."
+    },
+    {
+     "s": 5.95,
+     "e": 10.08,
+     "t": "The plant, its year, its enemies and its choices."
+    },
+    {
+     "s": 10.3,
+     "e": 12.41,
+     "t": "Every great wine begins here."
+    },
+    {
+     "s": 13.51,
+     "e": 15.95,
+     "t": "The vine's year has a clear order."
+    },
+    {
+     "s": 16.01,
+     "e": 23.04,
+     "t": "Budbreak, flowering, fruit set, veraison and harvest, then leaf fall and dormancy."
+    },
+    {
+     "s": 23.92,
+     "e": 28.34,
+     "t": "Budbreak starts when the days pass about ten degrees Celsius,"
+    },
+    {
+     "s": 28.65,
+     "e": 32.15,
+     "t": "around March in the north and September in the south."
+    },
+    {
+     "s": 32.41,
+     "e": 38.56,
+     "t": "Before it, the cut canes bleed sap, the first sign that the vine is waking up."
+    },
+    {
+     "s": 38.72,
+     "e": 42.6,
+     "t": "After flowering, poor fruit set is called coulure."
+    },
+    {
+     "s": 43.89,
+     "e": 49.59,
+     "t": "Veraison comes about five to seven weeks after fruit set: the berries soften,"
+    },
+    {
+     "s": 49.59,
+     "e": 53.54,
+     "t": "start to gather sugar, and red grapes change colour."
+    },
+    {
+     "s": 54.04,
+     "e": 56.8,
+     "t": "Even after harvest, the leaves matter."
+    },
+    {
+     "s": 57.75,
+     "e": 63.37,
+     "t": "They keep working until frost, and the vine stores carbohydrates for next year."
+    },
+    {
+     "s": 63.75,
+     "e": 68.73,
+     "t": "In fact, one grape takes two seasons, because the cluster is already formed"
+    },
+    {
+     "s": 68.73,
+     "e": 70.61,
+     "t": "inside the bud the year before."
+    },
+    {
+     "s": 71.43,
+     "e": 76.07,
+     "t": "Scientists describe each step with the Eichhorn and Lorenz scale: stage"
+    },
+    {
+     "s": 76.07,
+     "e": 81.48,
+     "t": "four is budburst, twenty-three is flowering, thirty-five is veraison and"
+    },
+    {
+     "s": 81.48,
+     "e": 83.46,
+     "t": "thirty-eight is harvest."
+    },
+    {
+     "s": 84.79,
+     "e": 85.68,
+     "t": "Now the great enemy."
+    },
+    {
+     "s": 85.68,
+     "e": 91.7,
+     "t": "Phylloxera is a tiny, aphid-like insect, native to eastern North America."
+    },
+    {
+     "s": 91.88,
+     "e": 97.1,
+     "t": "On European vines it attacks the roots, and by the 1880s it had devastated"
+    },
+    {
+     "s": 97.1,
+     "e": 98.82,
+     "t": "the vineyards of Europe."
+    },
+    {
+     "s": 99.07,
+     "e": 100.36,
+     "t": "There is no cure."
+    },
+    {
+     "s": 101.28,
+     "e": 104.45,
+     "t": "Once a vineyard is infested, you replant."
+    },
+    {
+     "s": 104.56,
+     "e": 108.98,
+     "t": "The defence is grafting onto American rootstocks, and today nearly every"
+    },
+    {
+     "s": 108.98,
+     "e": 111.16,
+     "t": "vine in the world is grafted."
+    },
+    {
+     "s": 111.54,
+     "e": 113.66,
+     "t": "Only a few places escape."
+    },
+    {
+     "s": 113.66,
+     "e": 117.47,
+     "t": "In Colares, Ramisco grows ungrafted in sand."
+    },
+    {
+     "s": 117.58,
+     "e": 122.93,
+     "t": "On Santorini, the volcanic soil keeps phylloxera out, and the vines are"
+    },
+    {
+     "s": 122.93,
+     "e": 127.36,
+     "t": "woven into low baskets called kouloura, against the wind."
+    },
+    {
+     "s": 127.93,
+     "e": 131.51,
+     "t": "The rootstocks have families, and the exam loves them."
+    },
+    {
+     "s": 131.76,
+     "e": 137.58,
+     "t": "One hundred ten Richter, eleven oh three Paulsen and one forty Ruggeri are"
+    },
+    {
+     "s": 137.58,
+     "e": 140.27,
+     "t": "Berlandieri crossed with Rupestris."
+    },
+    {
+     "s": 140.34,
+     "e": 145.8,
+     "t": "One oh one fourteen and thirty-three oh nine are Riparia with Rupestris."
+    },
+    {
+     "s": 145.8,
+     "e": 152.13,
+     "t": "SO4, five BB and four twenty A are Berlandieri with Riparia."
+    },
+    {
+     "s": 152.21,
+     "e": 155.18,
+     "t": "And Saint George is pure Rupestris."
+    },
+    {
+     "s": 156.21,
+     "e": 157.84,
+     "t": "Then the shape of the vine."
+    },
+    {
+     "s": 157.84,
+     "e": 163.29,
+     "t": "VSP means vertical shoot positioning, one curtain of shoots trained upward."
+    },
+    {
+     "s": 163.6,
+     "e": 168.15,
+     "t": "The Geneva Double Curtain splits a vigorous vine into two high cordons,"
+    },
+    {
+     "s": 168.15,
+     "e": 169.86,
+     "t": "with shoots hanging down."
+    },
+    {
+     "s": 169.91,
+     "e": 174.1,
+     "t": "Smart Dyson trains shoots both up and down from one cordon."
+    },
+    {
+     "s": 174.16,
+     "e": 178.37,
+     "t": "In Barolo, the rules demand a vertical trellis with Guyot pruning,"
+    },
+    {
+     "s": 178.37,
+     "e": 181.18,
+     "t": "and the pergola is not allowed."
+    },
+    {
+     "s": 181.42,
+     "e": 186.08,
+     "t": "And a newer method, Guyot Poussard, prunes without cutting across the sap"
+    },
+    {
+     "s": 186.08,
+     "e": 190.24,
+     "t": "paths, to protect the vine from trunk diseases like esca."
+    },
+    {
+     "s": 190.75,
+     "e": 194.42,
+     "t": "In California, the fear is Pierce's disease."
+    },
+    {
+     "s": 194.55,
+     "e": 199.95,
+     "t": "A bacterium, Xylella fastidiosa, blocks the water vessels of the vine."
+    },
+    {
+     "s": 200.01,
+     "e": 204.87,
+     "t": "Sharpshooter insects carry it: the glassy-winged sharpshooter in Southern"
+    },
+    {
+     "s": 204.87,
+     "e": 209.99,
+     "t": "California, the blue-green sharpshooter in coastal valleys like Napa."
+    },
+    {
+     "s": 210.27,
+     "e": 214.77,
+     "t": "The leaves fall and leave their stems on the cane, like matchsticks."
+    },
+    {
+     "s": 214.92,
+     "e": 218.24,
+     "t": "There is no cure in the field, only prevention."
+    },
+    {
+     "s": 218.8,
+     "e": 220.31,
+     "t": "But not every rot is bad."
+    },
+    {
+     "s": 220.31,
+     "e": 224.53,
+     "t": "Botrytis, in the right autumn, becomes noble rot."
+    },
+    {
+     "s": 224.63,
+     "e": 230.0,
+     "t": "It cracks the skin, the berry dries, and sugar and acid concentrate."
+    },
+    {
+     "s": 230.08,
+     "e": 233.33,
+     "t": "White grapes turn pink, then purple-brown."
+    },
+    {
+     "s": 233.64,
+     "e": 239.76,
+     "t": "The fungus leaves glycerol for a silky texture, and gluconic acid as its signature."
+    },
+    {
+     "s": 240.64,
+     "e": 242.58,
+     "t": "The vineyard also writes the aromas."
+    },
+    {
+     "s": 242.58,
+     "e": 248.56,
+     "t": "Rotundone, the black pepper of cool-climate Shiraz, was identified in Australia"
+    },
+    {
+     "s": 248.56,
+     "e": 253.67,
+     "t": "in 2008, and it depends on sunlight and bunch temperature."
+    },
+    {
+     "s": 254.15,
+     "e": 260.69,
+     "t": "The green pepper of Cabernet, Merlot and Sauvignon Blanc comes from methoxypyrazines,"
+    },
+    {
+     "s": 260.69,
+     "e": 263.96,
+     "t": "and more sun and full ripeness bring them down."
+    },
+    {
+     "s": 264.86,
+     "e": 268.45,
+     "t": "And the petrol note of Riesling grows with sun on the bunches,"
+    },
+    {
+     "s": 268.45,
+     "e": 271.56,
+     "t": "with bottle age and with warm storage."
+    },
+    {
+     "s": 272.37,
+     "e": 275.24,
+     "t": "Finally, climate at the edges."
+    },
+    {
+     "s": 275.44,
+     "e": 282.04,
+     "t": "In Mendoza, water is Andean snowmelt, carried in old canals called acequias."
+    },
+    {
+     "s": 282.27,
+     "e": 288.11,
+     "t": "In Ningxia, growers bury their vines every November to survive the winter,"
+    },
+    {
+     "s": 288.4,
+     "e": 294.05,
+     "t": "while on the Shandong Peninsula the sea is mild enough that they do not."
+    },
+    {
+     "s": 294.6,
+     "e": 298.78,
+     "t": "So when you taste a wine, remember the plant behind it."
+    },
+    {
+     "s": 299.13,
+     "e": 301.42,
+     "t": "Two seasons in every grape."
+    },
+    {
+     "s": 302.33,
+     "e": 304.78,
+     "t": "One insect that changed the world."
+    },
+    {
+     "s": 305.02,
+     "e": 308.91,
+     "t": "And a root that is almost always American."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 13.36,
+     "title": "The vine's year · Two seasons in every grape"
+    },
+    {
+     "t": 84.64,
+     "title": "Phylloxera · The great enemy"
+    },
+    {
+     "t": 127.78,
+     "title": "Rootstocks · The families"
+    },
+    {
+     "t": 156.06,
+     "title": "Training · The shape of the vine"
+    },
+    {
+     "t": 190.6,
+     "title": "California · Pierce's disease"
+    },
+    {
+     "t": 218.65,
+     "title": "Botrytis · Noble rot"
+    },
+    {
+     "t": 240.49,
+     "title": "Aromas · The vineyard writes the aromas"
+    },
+    {
+     "t": 272.22,
+     "title": "Climate · At the edges"
+    },
+    {
+     "t": 294.45,
+     "title": "In closing"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "adv-winemaking",
+   "title": "Winemaking · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "winemaking",
+   "video": "essays/adv-winemaking.mp4",
+   "duration": 294.96,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.06,
+     "e": 4.06,
+     "t": "Let me tell you what happens after the harvest, in the cellar,"
+    },
+    {
+     "s": 4.31,
+     "e": 8.73,
+     "t": "where small choices change everything you taste in the glass."
+    },
+    {
+     "s": 9.24,
+     "e": 10.31,
+     "t": "It starts with sugar."
+    },
+    {
+     "s": 10.31,
+     "e": 14.81,
+     "t": "Ripe grapes hold about eighteen to twenty-five percent sugar,"
+    },
+    {
+     "s": 14.81,
+     "e": 20.27,
+     "t": "mostly glucose and fructose, and the yeast turns them into alcohol."
+    },
+    {
+     "s": 20.35,
+     "e": 25.75,
+     "t": "Growers measure it in Brix, Baumé or Oechsle, where one degree Oechsle means"
+    },
+    {
+     "s": 25.75,
+     "e": 29.14,
+     "t": "one gram per liter of density above water."
+    },
+    {
+     "s": 29.36,
+     "e": 36.07,
+     "t": "In cooler places, the law may allow chaptalisation, adding sugar to raise the alcohol."
+    },
+    {
+     "s": 36.6,
+     "e": 38.92,
+     "t": "Then acidity and protection."
+    },
+    {
+     "s": 39.26,
+     "e": 44.41,
+     "t": "Most whites sit around pH three to three and a half, most reds around three"
+    },
+    {
+     "s": 44.41,
+     "e": 45.99,
+     "t": "and a half to four."
+    },
+    {
+     "s": 46.01,
+     "e": 51.4,
+     "t": "Sulfur dioxide protects the wine, but it works better at low pH,"
+    },
+    {
+     "s": 51.4,
+     "e": 54.9,
+     "t": "because more of it is in the active, molecular form."
+    },
+    {
+     "s": 55.22,
+     "e": 59.74,
+     "t": "That matters for Brettanomyces, the yeast of barnyard aromas,"
+    },
+    {
+     "s": 59.74,
+     "e": 65.13,
+     "t": "which is most dangerous between the end of fermentation and the first sulfur addition."
+    },
+    {
+     "s": 65.62,
+     "e": 68.79,
+     "t": "Next, the malolactic fermentation."
+    },
+    {
+     "s": 68.79,
+     "e": 75.63,
+     "t": "A bacterium, Oenococcus oeni, turns sharp malic acid into softer lactic acid."
+    },
+    {
+     "s": 75.63,
+     "e": 81.11,
+     "t": "It is standard for most reds and common for Chardonnay, and it makes the"
+    },
+    {
+     "s": 81.11,
+     "e": 82.81,
+     "t": "wine more stable."
+    },
+    {
+     "s": 83.09,
+     "e": 87.0,
+     "t": "The buttery note, diacetyl, comes from citric acid."
+    },
+    {
+     "s": 87.55,
+     "e": 92.66,
+     "t": "If a winemaker wants less butter, the bacteria can be added together with the yeast."
+    },
+    {
+     "s": 93.76,
+     "e": 95.33,
+     "t": "Now the Beaujolais trick."
+    },
+    {
+     "s": 95.33,
+     "e": 100.4,
+     "t": "In carbonic maceration, whole uncrushed berries ferment inside a vessel"
+    },
+    {
+     "s": 100.4,
+     "e": 102.3,
+     "t": "full of carbon dioxide."
+    },
+    {
+     "s": 103.14,
+     "e": 108.88,
+     "t": "The fermentation starts inside each berry, about half the malic acid disappears,"
+    },
+    {
+     "s": 108.88,
+     "e": 114.42,
+     "t": "and the wine comes out light, fruity and low in tannin, with notes of banana,"
+    },
+    {
+     "s": 114.42,
+     "e": 116.51,
+     "t": "bubble gum and kirsch."
+    },
+    {
+     "s": 117.08,
+     "e": 121.15,
+     "t": "For rosé, a red fermentation can be bled early."
+    },
+    {
+     "s": 121.59,
+     "e": 126.62,
+     "t": "The French call it saignée, the Italians salasso, and it also concentrates"
+    },
+    {
+     "s": 126.62,
+     "e": 128.32,
+     "t": "the red that remains."
+    },
+    {
+     "s": 128.52,
+     "e": 133.71,
+     "t": "For whites, stirring the lees is called bâtonnage, and in Muscadet,"
+    },
+    {
+     "s": 133.71,
+     "e": 137.56,
+     "t": "sur lie means the wine rests on its lees until bottling."
+    },
+    {
+     "s": 138.5,
+     "e": 140.91,
+     "t": "The barrels have names and sizes."
+    },
+    {
+     "s": 141.0,
+     "e": 144.56,
+     "t": "A Bordeaux barrique holds two hundred twenty-five liters,"
+    },
+    {
+     "s": 144.56,
+     "e": 149.39,
+     "t": "a Burgundy pièce two hundred twenty-eight, and a hogshead about three hundred."
+    },
+    {
+     "s": 149.39,
+     "e": 153.29,
+     "t": "American oak is white oak, Quercus alba."
+    },
+    {
+     "s": 153.29,
+     "e": 158.25,
+     "t": "French oak is Quercus petraea and robur, from forests like Tronçais,"
+    },
+    {
+     "s": 158.25,
+     "e": 161.88,
+     "t": "Allier, Nevers, Limousin and the Vosges."
+    },
+    {
+     "s": 162.33,
+     "e": 165.46,
+     "t": "Before bottling, the wine must be stable."
+    },
+    {
+     "s": 165.95,
+     "e": 169.39,
+     "t": "The little crystals you sometimes see are potassium bitartrate,"
+    },
+    {
+     "s": 169.39,
+     "e": 173.03,
+     "t": "harmless, and cold stabilisation prevents them."
+    },
+    {
+     "s": 173.31,
+     "e": 178.97,
+     "t": "The Australian Wine Research Institute tests it at minus four degrees for three days."
+    },
+    {
+     "s": 178.97,
+     "e": 182.91,
+     "t": "Egg white softens tannin and clarifies red wine."
+    },
+    {
+     "s": 183.94,
+     "e": 184.9,
+     "t": "Now the bubbles."
+    },
+    {
+     "s": 184.9,
+     "e": 189.56,
+     "t": "In the traditional method, the second fermentation happens in the bottle."
+    },
+    {
+     "s": 189.59,
+     "e": 194.97,
+     "t": "In Champagne, four thousand kilos of grapes may give twenty point five hectoliters"
+    },
+    {
+     "s": 194.97,
+     "e": 197.25,
+     "t": "of cuvée and five of taille."
+    },
+    {
+     "s": 197.5,
+     "e": 202.37,
+     "t": "The liqueur de tirage starts the second fermentation, remuage moves the"
+    },
+    {
+     "s": 202.37,
+     "e": 207.19,
+     "t": "lees into the neck, disgorgement removes them, and the liqueur d'expédition"
+    },
+    {
+     "s": 207.19,
+     "e": 208.82,
+     "t": "sets the dosage."
+    },
+    {
+     "s": 209.2,
+     "e": 214.39,
+     "t": "Non-vintage Champagne needs fifteen months, at least twelve on the lees,"
+    },
+    {
+     "s": 214.4,
+     "e": 217.04,
+     "t": "and vintage Champagne three years."
+    },
+    {
+     "s": 217.55,
+     "e": 223.72,
+     "t": "Prosecco is made in tanks, Asti in one tank fermentation stopped early to"
+    },
+    {
+     "s": 223.72,
+     "e": 229.6,
+     "t": "keep its sweetness, and pét-nat is bottled before the first fermentation ends."
+    },
+    {
+     "s": 230.65,
+     "e": 232.71,
+     "t": "And the sweet and the strong."
+    },
+    {
+     "s": 232.71,
+     "e": 238.35,
+     "t": "Amarone comes from dried grapes, the appassimento, and Ripasso is refermented"
+    },
+    {
+     "s": 238.35,
+     "e": 240.11,
+     "t": "on the skins left from Amarone."
+    },
+    {
+     "s": 240.11,
+     "e": 245.23,
+     "t": "Port and vin doux naturel are fortified during fermentation,"
+    },
+    {
+     "s": 245.49,
+     "e": 247.58,
+     "t": "so natural sugar remains."
+    },
+    {
+     "s": 247.92,
+     "e": 253.85,
+     "t": "In Port, the spirit, aguardente, is about seventy-seven percent."
+    },
+    {
+     "s": 254.17,
+     "e": 260.33,
+     "t": "A future Fino is fortified to about fifteen percent so flor can grow,"
+    },
+    {
+     "s": 260.54,
+     "e": 263.97,
+     "t": "an Oloroso to about seventeen so it cannot."
+    },
+    {
+     "s": 263.97,
+     "e": 271.85,
+     "t": "Madeira is heated in tanks, estufagem, or aged slowly in warm lofts, canteiro."
+    },
+    {
+     "s": 271.85,
+     "e": 277.23,
+     "t": "And Tokaji Aszú begins with botrytised berries picked one by one."
+    },
+    {
+     "s": 278.28,
+     "e": 281.39,
+     "t": "So remember the cellar by its numbers."
+    },
+    {
+     "s": 281.61,
+     "e": 285.1,
+     "t": "Two twenty-five and two twenty-eight liters."
+    },
+    {
+     "s": 285.17,
+     "e": 287.72,
+     "t": "Fifteen months and three years."
+    },
+    {
+     "s": 287.88,
+     "e": 290.55,
+     "t": "Fifteen and seventeen percent."
+    },
+    {
+     "s": 291.58,
+     "e": 294.38,
+     "t": "That is where the wine is shaped."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 9.09,
+     "title": "Sugar · Measuring ripeness"
+    },
+    {
+     "t": 36.45,
+     "title": "Acidity · pH and protection"
+    },
+    {
+     "t": 65.47,
+     "title": "Malolactic · Sharp to soft"
+    },
+    {
+     "t": 93.61,
+     "title": "Beaujolais · Carbonic maceration"
+    },
+    {
+     "t": 116.93,
+     "title": "Rosé and lees · Bleeding and stirring"
+    },
+    {
+     "t": 138.35,
+     "title": "Oak · Barrels have names and sizes"
+    },
+    {
+     "t": 162.18,
+     "title": "Stability · Before bottling"
+    },
+    {
+     "t": 183.79,
+     "title": "Sparkling · The traditional method"
+    },
+    {
+     "t": 230.5,
+     "title": "Sweet and fortified · The sweet and the strong"
+    },
+    {
+     "t": 278.13,
+     "title": "In closing"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "adv-vintages",
+   "title": "Vintages · The Details",
+   "subtitle": "The Advanced spoken essay",
+   "country": "Advanced · The details",
+   "art": "vintages",
+   "video": "essays/adv-vintages.mp4",
+   "duration": 322.12,
+   "free": false,
+   "cues": [
+    {
+     "s": 0.09,
+     "e": 2.17,
+     "t": "Let me tell you about the years."
+    },
+    {
+     "s": 2.36,
+     "e": 7.96,
+     "t": "Not every year is the same, and an Advanced sommelier must know which ones"
+    },
+    {
+     "s": 7.96,
+     "e": 11.4,
+     "t": "the weather blessed, and which ones it punished."
+    },
+    {
+     "s": 12.26,
+     "e": 14.15,
+     "t": "We start in Bordeaux."
+    },
+    {
+     "s": 14.18,
+     "e": 18.49,
+     "t": "The 1982 vintage made Robert Parker's reputation."
+    },
+    {
+     "s": 18.49,
+     "e": 24.34,
+     "t": "On the Berry Bros and Rudd chart, the perfect red years are 1982,"
+    },
+    {
+     "s": 24.34,
+     "e": 32.32,
+     "t": "1990, 2000, 2005, 2009, 2010 and 2016."
+    },
+    {
+     "s": 32.71,
+     "e": 37.9,
+     "t": "In 2003, all of Europe burned, with harvests in August."
+    },
+    {
+     "s": 37.9,
+     "e": 43.39,
+     "t": "In 2011, the reds were weak, but Sauternes was exceptional."
+    },
+    {
+     "s": 44.2,
+     "e": 49.08,
+     "t": "In 2013 came the hardest Bordeaux vintage in thirty years: cold,"
+    },
+    {
+     "s": 49.08,
+     "e": 50.74,
+     "t": "wet and rotten."
+    },
+    {
+     "s": 51.12,
+     "e": 56.16,
+     "t": "In 2014, a dry autumn rescued the northern Médoc."
+    },
+    {
+     "s": 56.19,
+     "e": 64.08,
+     "t": "2015 belonged to the Right Bank and to Margaux, and 2016 gave the best Médoc since 2010."
+    },
+    {
+     "s": 64.52,
+     "e": 69.22,
+     "t": "On the night of the twenty-seventh of April 2017, frost took about forty"
+    },
+    {
+     "s": 69.22,
+     "e": 70.56,
+     "t": "percent of the crop."
+    },
+    {
+     "s": 70.56,
+     "e": 74.38,
+     "t": "2021 brought frost again, then mildew."
+    },
+    {
+     "s": 74.74,
+     "e": 79.32,
+     "t": "And 2022 was the opposite: four heatwaves, drought and fires,"
+    },
+    {
+     "s": 79.32,
+     "e": 85.26,
+     "t": "and still an outstanding year, with Mouton's earliest harvest since 1893."
+    },
+    {
+     "s": 85.38,
+     "e": 92.73,
+     "t": "And remember Yquem: in 2012, after September rain, it released no wine under its own name."
+    },
+    {
+     "s": 93.61,
+     "e": 95.01,
+     "t": "Now Burgundy."
+    },
+    {
+     "s": 95.07,
+     "e": 100.11,
+     "t": "The perfect red years on that same chart are 1990 and 2005,"
+    },
+    {
+     "s": 100.11,
+     "e": 102.66,
+     "t": "and for whites, 2014."
+    },
+    {
+     "s": 102.88,
+     "e": 106.85,
+     "t": "In 2016, frost was terrible in some places."
+    },
+    {
+     "s": 107.09,
+     "e": 111.78,
+     "t": "But in April 2021, no vineyard of the Côte de Beaune was spared,"
+    },
+    {
+     "s": 111.92,
+     "e": 115.26,
+     "t": "and many villages lost half to four fifths of their crop,"
+    },
+    {
+     "s": 115.44,
+     "e": 118.56,
+     "t": "and older growers compared it to 1951."
+    },
+    {
+     "s": 118.94,
+     "e": 123.6,
+     "t": "Two years later, 2023 gave the largest harvest on record."
+    },
+    {
+     "s": 124.01,
+     "e": 129.23,
+     "t": "In Champagne, the perfect years on the chart are 1990, 2002,"
+    },
+    {
+     "s": 129.23,
+     "e": 132.85,
+     "t": "2008, 2018 and 2020."
+    },
+    {
+     "s": 132.85,
+     "e": 136.36,
+     "t": "2012 was hit by mildew, and still became top class."
+    },
+    {
+     "s": 136.77,
+     "e": 139.1,
+     "t": "2015 had the driest summer on record."
+    },
+    {
+     "s": 139.1,
+     "e": 144.51,
+     "t": "2017 was the most challenging of its decade, with rot and mushroom flavours."
+    },
+    {
+     "s": 144.51,
+     "e": 151.17,
+     "t": "And 2021, after frost and mildew, may be the smallest crop in about forty years."
+    },
+    {
+     "s": 151.17,
+     "e": 152.79,
+     "t": "Let's go to Piedmont."
+    },
+    {
+     "s": 153.33,
+     "e": 163.21,
+     "t": "Decanter gives five stars to 1990, 1996, 2001, 2006, 2010,"
+    },
+    {
+     "s": 163.21,
+     "e": 165.23,
+     "t": "2015 and 2016."
+    },
+    {
+     "s": 165.23,
+     "e": 169.34,
+     "t": "2002 got only one and a half, after hail and rain."
+    },
+    {
+     "s": 169.46,
+     "e": 175.69,
+     "t": "In 2014, hail hit Barolo, and Cavallotto made no Barolo from Bricco Boschis,"
+    },
+    {
+     "s": 175.7,
+     "e": 177.84,
+     "t": "while Barbaresco largely escaped."
+    },
+    {
+     "s": 177.84,
+     "e": 180.22,
+     "t": "2017 was extreme heat."
+    },
+    {
+     "s": 180.22,
+     "e": 185.83,
+     "t": "2021 had frost and hail, and 2022 was the second drought in a row."
+    },
+    {
+     "s": 186.27,
+     "e": 190.73,
+     "t": "In Montalcino, the Consorzio rates each harvest with stars."
+    },
+    {
+     "s": 190.73,
+     "e": 196.89,
+     "t": "Five stars for 2010, 2012, 2015 and 2016."
+    },
+    {
+     "s": 196.89,
+     "e": 203.95,
+     "t": "Four for 2011, 2013 and 2017, a year of frost and then drought."
+    },
+    {
+     "s": 204.1,
+     "e": 210.43,
+     "t": "And three for 2014, the coldest and wettest summer in about sixty years."
+    },
+    {
+     "s": 210.72,
+     "e": 216.2,
+     "t": "In Rioja, the Consejo Regulador uses five words: Mediana,"
+    },
+    {
+     "s": 216.2,
+     "e": 219.15,
+     "t": "Normal, Buena, Muy Buena and Excelente."
+    },
+    {
+     "s": 219.15,
+     "e": 227.06,
+     "t": "1964 is the legendary Excelente, and in April 2026, the 2025 vintage was"
+    },
+    {
+     "s": 227.06,
+     "e": 229.21,
+     "t": "rated Excelente too."
+    },
+    {
+     "s": 229.56,
+     "e": 234.91,
+     "t": "In the Douro, each Port house decides alone whether to declare a vintage."
+    },
+    {
+     "s": 234.91,
+     "e": 243.97,
+     "t": "The great post-war years include 1945, 1955, 1963, 1966 and 1970."
+    },
+    {
+     "s": 243.97,
+     "e": 246.56,
+     "t": "2011 was widely declared."
+    },
+    {
+     "s": 247.53,
+     "e": 254.5,
+     "t": "Then came 2016 and 2017, back to back, and for Symington the first back-to-back"
+    },
+    {
+     "s": 254.5,
+     "e": 257.44,
+     "t": "general declaration since 1882."
+    },
+    {
+     "s": 258.33,
+     "e": 263.06,
+     "t": "And the Fladgate houses, Taylor's, Fonseca and Croft, traditionally announce"
+    },
+    {
+     "s": 263.06,
+     "e": 265.8,
+     "t": "on Saint George's Day, the twenty-third of April."
+    },
+    {
+     "s": 265.8,
+     "e": 267.06,
+     "t": "Finally, Napa."
+    },
+    {
+     "s": 267.97,
+     "e": 272.0,
+     "t": "2011 was cold and rainy, almost like Bordeaux."
+    },
+    {
+     "s": 272.82,
+     "e": 277.45,
+     "t": "2013 was called the vintage of a generation."
+    },
+    {
+     "s": 277.45,
+     "e": 283.53,
+     "t": "2017 brought heat, then October wildfires, when about ninety percent of"
+    },
+    {
+     "s": 283.53,
+     "e": 285.76,
+     "t": "the grapes were already picked."
+    },
+    {
+     "s": 286.03,
+     "e": 290.9,
+     "t": "In 2020, the Glass Fire began on the twenty-seventh of September,"
+    },
+    {
+     "s": 291.23,
+     "e": 294.24,
+     "t": "and some estates released no red wine at all."
+    },
+    {
+     "s": 294.43,
+     "e": 301.44,
+     "t": "2021 gave drought and low yields, and 2022 a brutal Labor Day heatwave."
+    },
+    {
+     "s": 302.33,
+     "e": 303.64,
+     "t": "So learn the years in pairs and patterns."
+    },
+    {
+     "s": 303.64,
+     "e": 306.86,
+     "t": "Frost in 2017 and 2021."
+    },
+    {
+     "s": 306.86,
+     "e": 310.53,
+     "t": "Heat in 2003 and 2022."
+    },
+    {
+     "s": 310.69,
+     "e": 316.6,
+     "t": "Back-to-back Ports in 2016 and 2017."
+    },
+    {
+     "s": 317.46,
+     "e": 322.12,
+     "t": "When you know the year, you know the wine before you taste it."
+    }
+   ],
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "t": 12.11,
+     "title": "Bordeaux · Bordeaux"
+    },
+    {
+     "t": 93.46,
+     "title": "Burgundy · Burgundy"
+    },
+    {
+     "t": 123.86,
+     "title": "Champagne · Champagne"
+    },
+    {
+     "t": 151.02,
+     "title": "Piedmont · Piedmont"
+    },
+    {
+     "t": 186.12,
+     "title": "Montalcino · The Consorzio's stars"
+    },
+    {
+     "t": 210.57,
+     "title": "Rioja · Five words"
+    },
+    {
+     "t": 229.41,
+     "title": "Port · Declared vintages"
+    },
+    {
+     "t": 265.65,
+     "title": "Napa · Napa"
+    },
+    {
+     "t": 302.18,
+     "title": "In closing"
+    }
+   ],
+   "places": []
   }
  ]
 }
