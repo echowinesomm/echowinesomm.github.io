@@ -1,5 +1,5 @@
 {
- "version": 2026121502,
+ "version": 2026121503,
  "essays": [
   {
    "id": "burgundy",
@@ -10923,302 +10923,302 @@
    "country": "Advanced · The details",
    "art": "terroir-fr-06",
    "video": "essays/adv-france.mp4",
-   "duration": 235.92,
+   "duration": 261.42,
    "free": false,
    "cues": [
     {
-     "s": 2.39,
-     "e": 8.49,
+     "s": 0.36,
+     "e": 7.37,
      "t": "Let me tell you about France, but not the France everyone knows."
     },
     {
-     "s": 9.61,
-     "e": 13.2,
+     "s": 8.37,
+     "e": 12.94,
      "t": "Let me tell you the France of the details, the France that separates a good"
     },
     {
-     "s": 13.2,
-     "e": 14.9,
+     "s": 12.94,
+     "e": 15.04,
      "t": "sommelier from a great one."
     },
     {
-     "s": 16.01,
-     "e": 17.56,
+     "s": 15.95,
+     "e": 17.71,
      "t": "We start in Chablis."
     },
     {
-     "s": 17.63,
-     "e": 21.2,
+     "s": 17.94,
+     "e": 22.72,
      "t": "Everyone knows it is Chardonnay, but here is what matters."
     },
     {
-     "s": 22.62,
-     "e": 26.82,
+     "s": 23.22,
+     "e": 28.06,
      "t": "The seven Grand Crus sit together on one hillside, on the right bank of"
     },
     {
-     "s": 26.82,
-     "e": 30.65,
+     "s": 28.06,
+     "e": 32.48,
      "t": "the Serein River, facing southwest, on Kimmeridgian marl."
     },
     {
-     "s": 30.65,
-     "e": 35.36,
+     "s": 32.48,
+     "e": 39.13,
      "t": "Blanchot, Bougros, Les Clos, Grenouilles, Preuses, Valmur and Vaudésir."
     },
     {
-     "s": 36.4,
-     "e": 41.24,
+     "s": 39.59,
+     "e": 44.95,
      "t": "And between Vaudésir and Preuses there is La Moutonne, a famous vineyard"
     },
     {
-     "s": 41.46,
-     "e": 43.45,
+     "s": 44.95,
+     "e": 47.47,
      "t": "that is not an official climat."
     },
     {
-     "s": 43.59,
-     "e": 49.45,
+     "s": 47.47,
+     "e": 53.92,
      "t": "Petit Chablis, on the other hand, grows mostly on the younger Portlandian limestone."
     },
     {
-     "s": 51.1,
-     "e": 51.78,
+     "s": 55.08,
+     "e": 55.94,
      "t": "Now the Côte d'Or."
     },
     {
-     "s": 51.78,
-     "e": 54.53,
+     "s": 55.94,
+     "e": 59.84,
      "t": "Corton is the only red Grand Cru in the Côte de Beaune."
     },
     {
-     "s": 54.53,
-     "e": 59.48,
+     "s": 59.84,
+     "e": 66.21,
      "t": "Musigny is the only Grand Cru of the Côte de Nuits allowed to make white wine."
     },
     {
-     "s": 59.65,
-     "e": 64.22,
+     "s": 66.63,
+     "e": 71.53,
      "t": "And the Clos de Vougeot, about fifty hectares inside one wall,"
     },
     {
-     "s": 64.22,
-     "e": 66.27,
+     "s": 71.53,
+     "e": 74.3,
      "t": "is shared by around eighty owners."
     },
     {
-     "s": 67.16,
-     "e": 69.07,
+     "s": 74.59,
+     "e": 77.77,
      "t": "That is why the name on the label is never enough."
     },
     {
-     "s": 69.07,
-     "e": 72.15,
+     "s": 77.88,
+     "e": 79.77,
      "t": "You must know the producer."
     },
     {
-     "s": 73.78,
-     "e": 75.18,
+     "s": 80.62,
+     "e": 82.33,
      "t": "Let's go to Bordeaux."
     },
     {
-     "s": 75.51,
-     "e": 80.76,
+     "s": 82.63,
+     "e": 88.86,
      "t": "The 1855 classification barely moved, but Saint-Émilion is different."
     },
     {
-     "s": 81.32,
-     "e": 84.54,
+     "s": 89.12,
+     "e": 93.28,
      "t": "Its classification is reviewed about every ten years."
     },
     {
-     "s": 84.78,
-     "e": 89.4,
+     "s": 93.57,
+     "e": 99.47,
      "t": "In 2022, Ausone, Cheval Blanc and Angélus chose to leave it,"
     },
     {
-     "s": 89.94,
-     "e": 94.11,
+     "s": 99.47,
+     "e": 104.29,
      "t": "and Figeac rose to Premier Grand Cru Classé A, next to Pavie."
     },
     {
-     "s": 94.11,
-     "e": 98.22,
+     "s": 104.29,
+     "e": 108.71,
      "t": "In Sauternes, the secret is the little Ciron River."
     },
     {
-     "s": 98.64,
-     "e": 103.64,
+     "s": 109.12,
+     "e": 114.83,
      "t": "Its cold water meets the warmer Garonne, the autumn mist rises in the morning,"
     },
     {
-     "s": 103.71,
-     "e": 107.0,
+     "s": 114.83,
+     "e": 119.55,
      "t": "the afternoon is dry and warm, and noble rot does its work."
     },
     {
-     "s": 108.41,
-     "e": 111.09,
+     "s": 120.01,
+     "e": 123.29,
      "t": "In Champagne, remember the numbers."
     },
     {
-     "s": 111.09,
-     "e": 115.54,
+     "s": 123.29,
+     "e": 128.85,
      "t": "Seventeen villages are rated Grand Cru, and forty-two are Premier Cru."
     },
     {
-     "s": 116.46,
-     "e": 122.04,
+     "s": 129.25,
+     "e": 135.06,
      "t": "The old pricing scale behind them, the échelle des crus, ended in 2010,"
     },
     {
-     "s": 122.63,
-     "e": 124.46,
+     "s": 135.06,
+     "e": 137.47,
      "t": "but the names stayed on the labels."
     },
     {
-     "s": 125.96,
-     "e": 129.31,
+     "s": 137.95,
+     "e": 142.15,
      "t": "Now the Loire, where Chenin Blanc shows everything it can do."
     },
     {
-     "s": 129.51,
-     "e": 134.29,
+     "s": 142.29,
+     "e": 147.06,
      "t": "In Savennières, there are two special appellations: Roche aux Moines,"
     },
     {
-     "s": 134.29,
-     "e": 139.05,
+     "s": 147.06,
+     "e": 152.08,
      "t": "and Coulée de Serrant, a monopole of the Joly family and one of the pioneers"
     },
     {
-     "s": 139.05,
-     "e": 140.34,
+     "s": 152.08,
+     "e": 153.83,
      "t": "of biodynamics."
     },
     {
-     "s": 141.57,
-     "e": 146.35,
+     "s": 154.11,
+     "e": 159.75,
      "t": "And since 2011, Quarts de Chaume is the only Grand Cru of the Loire,"
     },
     {
-     "s": 146.45,
-     "e": 148.83,
+     "s": 159.75,
+     "e": 162.75,
      "t": "for sweet wines touched by botrytis."
     },
     {
-     "s": 148.83,
-     "e": 152.59,
+     "s": 163.13,
+     "e": 166.01,
      "t": "In the Northern Rhône, Hermitage is a mosaic."
     },
     {
-     "s": 152.59,
-     "e": 155.35,
+     "s": 166.01,
+     "e": 169.83,
      "t": "Les Bessards gives granite, power and structure."
     },
     {
-     "s": 155.48,
-     "e": 158.59,
+     "s": 169.91,
+     "e": 173.47,
      "t": "L'Hermite and Le Méal give richness and perfume."
     },
     {
-     "s": 158.59,
-     "e": 163.53,
+     "s": 173.62,
+     "e": 178.77,
      "t": "Next to Condrieu is Château-Grillet, a tiny appellation for Viognier,"
     },
     {
-     "s": 163.79,
-     "e": 164.65,
+     "s": 178.77,
+     "e": 180.65,
      "t": "owned by one estate."
     },
     {
-     "s": 164.65,
-     "e": 169.91,
+     "s": 180.85,
+     "e": 185.98,
      "t": "In the south, Châteauneuf-du-Pape may be red or white, but never rosé."
     },
     {
-     "s": 172.38,
-     "e": 173.32,
+     "s": 187.13,
+     "e": 188.3,
      "t": "Let's not forget the Jura."
     },
     {
-     "s": 173.32,
-     "e": 178.04,
+     "s": 188.3,
+     "e": 193.96,
      "t": "Château-Chalon makes only vin jaune, from Savagnin, aged under a veil of"
     },
     {
-     "s": 178.04,
-     "e": 182.31,
+     "s": 193.96,
+     "e": 199.12,
      "t": "yeast for at least six years and three months, and bottled in the sixty-two"
     },
     {
-     "s": 182.31,
-     "e": 182.98,
+     "s": 199.12,
+     "e": 200.92,
      "t": "centiliter clavelin."
     },
     {
-     "s": 182.98,
-     "e": 186.44,
+     "s": 201.46,
+     "e": 203.8,
      "t": "And the south hides some treasures."
     },
     {
-     "s": 186.81,
-     "e": 191.21,
+     "s": 203.8,
+     "e": 209.05,
      "t": "Near Nice, Bellet grows rare grapes like Braquet and Folle Noire."
     },
     {
-     "s": 191.21,
-     "e": 194.77,
+     "s": 209.05,
+     "e": 213.63,
      "t": "Near Marseille, Cassis makes whites from Marsanne and Clairette."
     },
     {
-     "s": 194.77,
-     "e": 198.92,
+     "s": 213.63,
+     "e": 219.22,
      "t": "In Limoux, the local tradition says monks were making sparkling wine from"
     },
     {
-     "s": 198.92,
-     "e": 203.98,
+     "s": 219.22,
+     "e": 225.27,
      "t": "Mauzac long before Champagne, and we still drink it as Blanquette de Limoux."
     },
     {
-     "s": 204.13,
-     "e": 208.53,
+     "s": 226.14,
+     "e": 231.02,
      "t": "In Jurançon, Petit Manseng hangs late on the vine and becomes golden and"
     },
     {
-     "s": 208.53,
-     "e": 211.0,
+     "s": 231.02,
+     "e": 234.2,
      "t": "sweet, yet always fresh."
     },
     {
-     "s": 212.34,
-     "e": 216.61,
+     "s": 234.77,
+     "e": 240.05,
      "t": "And on the island of Corsica, Patrimonio is the home of Nielluccio,"
     },
     {
-     "s": 216.82,
-     "e": 218.55,
+     "s": 240.39,
+     "e": 243.08,
      "t": "while Ajaccio belongs to Sciaccarellu."
     },
     {
-     "s": 218.55,
-     "e": 225.03,
+     "s": 243.08,
+     "e": 249.8,
      "t": "So when someone asks you about France, do not stop at the famous names."
     },
     {
-     "s": 225.03,
-     "e": 228.38,
+     "s": 249.8,
+     "e": 254.02,
      "t": "Talk about the river that makes the mist, the hill that makes the Grand"
     },
     {
-     "s": 228.38,
-     "e": 231.01,
+     "s": 254.02,
+     "e": 257.55,
      "t": "Cru, and the family that keeps the vineyard."
     },
     {
-     "s": 231.83,
-     "e": 234.52,
+     "s": 257.85,
+     "e": 261.11,
      "t": "That is how you show you truly know France."
     }
    ],
@@ -11228,39 +11228,39 @@
      "title": "Introduction"
     },
     {
-     "t": 15.86,
+     "t": 15.8,
      "title": "Chablis · Seven Grands Crus, one hillside"
     },
     {
-     "t": 50.95,
+     "t": 54.93,
      "title": "Côte d’Or · One red, one white, one wall"
     },
     {
-     "t": 73.63,
+     "t": 80.47,
      "title": "Bordeaux · Saint-Émilion moves, Sauternes waits for mist"
     },
     {
-     "t": 108.26,
+     "t": 119.86,
      "title": "Champagne · Remember the numbers"
     },
     {
-     "t": 125.81,
+     "t": 137.8,
      "title": "Loire · Chenin Blanc, from dry to Grand Cru"
     },
     {
-     "t": 148.68,
+     "t": 162.98,
      "title": "Rhône · A mosaic hill and a one-estate appellation"
     },
     {
-     "t": 172.23,
+     "t": 186.98,
      "title": "Jura · Château-Chalon"
     },
     {
-     "t": 182.83,
+     "t": 201.31,
      "title": "The south · Hidden treasures"
     },
     {
-     "t": 218.4,
+     "t": 242.93,
      "title": "In closing"
     }
    ],
@@ -11272,109 +11272,109 @@
      "point": "chablisv"
     },
     {
-     "t": 51.78,
+     "t": 55.94,
      "name": "Corton",
      "map": "map-cote-dor",
      "point": "gc-corton"
     },
     {
-     "t": 54.53,
+     "t": 59.84,
      "name": "Musigny",
      "map": "map-cote-dor",
      "point": "gc-musigny"
     },
     {
-     "t": 59.85,
+     "t": 66.8,
      "name": "Clos de Vougeot",
      "map": "map-cote-dor",
      "point": "gc-vougeot"
     },
     {
-     "t": 74.16,
+     "t": 81.15,
      "name": "Bordeaux",
      "map": "map-bordeaux",
      "point": "bdx"
     },
     {
-     "t": 78.99,
+     "t": 86.76,
      "name": "Saint-Émilion",
      "map": "map-bordeaux",
      "point": "stemilion"
     },
     {
-     "t": 94.17,
+     "t": 104.41,
      "name": "Sauternes",
      "map": "map-bordeaux",
      "point": "sauternes"
     },
     {
-     "t": 129.58,
+     "t": 142.39,
      "name": "Savennières",
      "map": "map-loire",
      "point": "savennieres"
     },
     {
-     "t": 143.03,
+     "t": 156.07,
      "name": "Quarts de Chaume",
      "map": "map-loire",
      "point": "quarts"
     },
     {
-     "t": 151.53,
+     "t": 164.67,
      "name": "Hermitage",
      "map": "map-nrhone",
      "point": "hermitage"
     },
     {
-     "t": 159.31,
+     "t": 173.99,
      "name": "Condrieu",
      "map": "map-nrhone",
      "point": "condrieu"
     },
     {
-     "t": 159.82,
+     "t": 174.81,
      "name": "Château-Grillet",
      "map": "map-nrhone",
      "point": "grillet"
     },
     {
-     "t": 166.18,
+     "t": 181.97,
      "name": "Châteauneuf-du-Pape",
      "map": "map-srhone",
      "point": "cdp"
     },
     {
-     "t": 188.26,
+     "t": 205.14,
      "name": "Bellet",
      "map": "map-provence",
      "point": "bellet"
     },
     {
-     "t": 192.58,
+     "t": 210.73,
      "name": "Cassis",
      "map": "map-provence",
      "point": "cassis"
     },
     {
-     "t": 195.78,
+     "t": 213.78,
      "name": "Limoux",
      "map": "map-languedoc",
      "point": "limoux"
     },
     {
-     "t": 204.19,
+     "t": 226.26,
      "name": "Jurançon",
      "map": "map-sudouest",
      "point": "jurancon"
     },
     {
-     "t": 214.23,
+     "t": 236.97,
      "name": "Patrimonio",
      "map": "map-corsica",
      "point": "patrimonio"
     },
     {
-     "t": 216.96,
+     "t": 240.5,
      "name": "Ajaccio",
      "map": "map-corsica",
      "point": "a-ajaccio"
@@ -11388,337 +11388,337 @@
    "country": "Advanced · The details",
    "art": "terroir-it-05",
    "video": "essays/adv-italy.mp4",
-   "duration": 280.54,
+   "duration": 275.26,
    "free": false,
    "cues": [
     {
-     "s": 1.44,
-     "e": 9.04,
+     "s": 0.0,
+     "e": 8.82,
      "t": "Let me tell you about Italy, the way an Advanced sommelier needs to know it."
     },
     {
-     "s": 9.35,
-     "e": 10.98,
+     "s": 8.83,
+     "e": 10.67,
      "t": "Not the postcards."
     },
     {
-     "s": 10.98,
-     "e": 15.42,
+     "s": 10.67,
+     "e": 15.16,
      "t": "The rules, the places and the numbers that live behind the label."
     },
     {
-     "s": 16.54,
-     "e": 17.66,
+     "s": 16.32,
+     "e": 17.48,
      "t": "We begin in Piedmont."
     },
     {
-     "s": 17.66,
-     "e": 23.24,
+     "s": 17.48,
+     "e": 23.2,
      "t": "Barolo has one hundred eighty-one named vineyard areas, called MGAs,"
     },
     {
-     "s": 23.46,
-     "e": 25.86,
+     "s": 23.2,
+     "e": 25.63,
      "t": "like Cannubi, Brunate and Francia."
     },
     {
-     "s": 25.86,
-     "e": 28.12,
+     "s": 25.63,
+     "e": 27.94,
      "t": "Barbaresco has sixty-six."
     },
     {
-     "s": 28.12,
-     "e": 33.47,
+     "s": 27.94,
+     "e": 32.86,
      "t": "Barolo needs thirty-eight months of ageing, eighteen of them in wood,"
     },
     {
-     "s": 33.72,
-     "e": 35.36,
+     "s": 33.04,
+     "e": 34.87,
      "t": "and the Riserva needs sixty-two."
     },
     {
-     "s": 35.36,
-     "e": 38.06,
+     "s": 34.87,
+     "e": 37.78,
      "t": "Barbaresco Riserva needs fifty."
     },
     {
-     "s": 38.06,
-     "e": 44.31,
+     "s": 37.78,
+     "e": 43.72,
      "t": "Serralunga d'Alba, on the eastern edge of Barolo, gives the most structured wines."
     },
     {
-     "s": 44.31,
-     "e": 49.55,
+     "s": 43.72,
+     "e": 49.0,
      "t": "Further north, in Alto Piemonte, Nebbiolo is called Spanna,"
     },
     {
-     "s": 49.55,
-     "e": 54.87,
+     "s": 49.02,
+     "e": 53.81,
      "t": "and Gattinara must age thirty-five months, twenty-four in wood."
     },
     {
-     "s": 55.46,
-     "e": 61.78,
+     "s": 54.38,
+     "e": 60.82,
      "t": "And in the Asti hills, Nizza is now its own DOCG, one hundred percent Barbera."
     },
     {
-     "s": 63.19,
-     "e": 63.91,
+     "s": 61.9,
+     "e": 62.71,
      "t": "Now Lombardy."
     },
     {
-     "s": 63.91,
-     "e": 68.98,
+     "s": 62.71,
+     "e": 67.78,
      "t": "In Valtellina, Nebbiolo is called Chiavennasca, and the grapes are dried"
     },
     {
-     "s": 68.98,
-     "e": 74.75,
+     "s": 67.78,
+     "e": 73.49,
      "t": "to make Sforzato, also called Sfursat, a dry red with real power."
     },
     {
-     "s": 74.75,
-     "e": 79.54,
+     "s": 73.9,
+     "e": 78.52,
      "t": "Near Lake Iseo, Franciacorta makes traditional method wines."
     },
     {
-     "s": 79.54,
-     "e": 85.71,
+     "s": 78.52,
+     "e": 84.58,
      "t": "Non-vintage needs eighteen months on the lees, Satèn and Rosé twenty-four,"
     },
     {
-     "s": 86.2,
-     "e": 88.77,
+     "s": 84.62,
+     "e": 87.13,
      "t": "Millesimato thirty and Riserva sixty."
     },
     {
-     "s": 88.77,
-     "e": 94.09,
+     "s": 87.13,
+     "e": 92.58,
      "t": "Satèn is made only from white grapes, under five atmospheres of pressure,"
     },
     {
-     "s": 94.13,
-     "e": 96.33,
+     "s": 92.58,
+     "e": 95.13,
      "t": "so it feels soft and silky."
     },
     {
-     "s": 97.35,
-     "e": 101.74,
+     "s": 95.94,
+     "e": 100.45,
      "t": "And on the south shore of Lake Garda, Lugana is made from Turbiana,"
     },
     {
-     "s": 101.74,
-     "e": 104.55,
+     "s": 100.45,
+     "e": 103.53,
      "t": "shared between Lombardy and the Veneto."
     },
     {
-     "s": 105.74,
-     "e": 111.19,
+     "s": 103.95,
+     "e": 109.75,
      "t": "In the Veneto, Soave lies east of Verona, at least seventy percent Garganega,"
     },
     {
-     "s": 111.19,
-     "e": 113.95,
+     "s": 109.75,
+     "e": 112.42,
      "t": "on volcanic and limestone hills."
     },
     {
-     "s": 114.03,
-     "e": 119.53,
+     "s": 112.42,
+     "e": 117.28,
      "t": "In Conegliano Valdobbiadene, Prosecco Superiore must be at least eighty-five"
     },
     {
-     "s": 119.53,
-     "e": 120.34,
+     "s": 117.28,
+     "e": 118.06,
      "t": "percent Glera."
     },
     {
-     "s": 120.34,
-     "e": 126.23,
+     "s": 118.06,
+     "e": 123.5,
      "t": "Cartizze is the top sub-zone, and Rive means grapes from one of forty-three"
     },
     {
-     "s": 126.23,
-     "e": 128.2,
+     "s": 123.5,
+     "e": 125.89,
      "t": "named villages or hamlets."
     },
     {
-     "s": 129.2,
-     "e": 130.11,
+     "s": 126.44,
+     "e": 127.44,
      "t": "Let's go to Tuscany."
     },
     {
-     "s": 130.11,
-     "e": 135.74,
+     "s": 127.44,
+     "e": 133.57,
      "t": "Chianti Classico now has eleven UGAs, village areas such as Panzano,"
     },
     {
-     "s": 135.76,
-     "e": 138.15,
+     "s": 133.57,
+     "e": 136.01,
      "t": "Radda, Gaiole and Lamole."
     },
     {
-     "s": 138.15,
-     "e": 144.22,
+     "s": 136.01,
+     "e": 142.02,
      "t": "From the 2027 vintage, Gran Selezione must be at least ninety percent Sangiovese,"
     },
     {
-     "s": 144.55,
-     "e": 149.78,
+     "s": 142.09,
+     "e": 147.03,
      "t": "with only native grapes in the rest, and it ages at least thirty months."
     },
     {
-     "s": 149.78,
-     "e": 155.39,
+     "s": 147.09,
+     "e": 152.5,
      "t": "In Montalcino, Rosso di Montalcino may be released from the first of September"
     },
     {
-     "s": 155.39,
-     "e": 157.28,
+     "s": 152.5,
+     "e": 154.59,
      "t": "of the year after harvest."
     },
     {
-     "s": 157.38,
-     "e": 162.84,
+     "s": 154.69,
+     "e": 160.09,
      "t": "In Montepulciano, there is a new level above Riserva, called Pieve,"
     },
     {
-     "s": 162.84,
-     "e": 168.72,
+     "s": 160.09,
+     "e": 165.49,
      "t": "approved in 2025, with twelve Pievi, older vines and at least eighty-five"
     },
     {
-     "s": 168.72,
-     "e": 170.32,
+     "s": 165.49,
+     "e": 167.33,
      "t": "percent Sangiovese."
     },
     {
-     "s": 171.2,
-     "e": 176.08,
+     "s": 167.76,
+     "e": 173.76,
      "t": "On the coast, Bolgheri Sassicaia became its own DOC in 2013,"
     },
     {
-     "s": 176.22,
-     "e": 179.12,
+     "s": 173.8,
+     "e": 176.9,
      "t": "at least eighty percent Cabernet Sauvignon."
     },
     {
-     "s": 179.54,
-     "e": 183.38,
+     "s": 177.09,
+     "e": 181.44,
      "t": "And in the Maremma, Sangiovese takes another name, Morellino."
     },
     {
-     "s": 183.38,
-     "e": 190.25,
+     "s": 181.92,
+     "e": 187.26,
      "t": "In Umbria, Montefalco Sagrantino is one hundred percent Sagrantino,"
     },
     {
-     "s": 190.52,
-     "e": 195.71,
+     "s": 187.33,
+     "e": 191.9,
      "t": "one of the most tannic grapes in the world, aged at least thirty-seven months,"
     },
     {
-     "s": 195.77,
-     "e": 197.0,
+     "s": 191.9,
+     "e": 193.67,
      "t": "twelve in barrel."
     },
     {
-     "s": 198.24,
-     "e": 198.77,
+     "s": 194.2,
+     "e": 194.8,
      "t": "Now the south."
     },
     {
-     "s": 198.77,
-     "e": 203.64,
+     "s": 194.8,
+     "e": 200.15,
      "t": "In Campania, Taurasi is at least eighty-five percent Aglianico,"
     },
     {
-     "s": 203.7,
-     "e": 208.13,
+     "s": 200.15,
+     "e": 204.82,
      "t": "aged three years, one in barrel, and four years for the Riserva."
     },
     {
-     "s": 208.13,
-     "e": 211.86,
+     "s": 204.82,
+     "e": 208.4,
      "t": "In Calabria, Cirò is built on Gaglioppo."
     },
     {
-     "s": 211.86,
-     "e": 216.67,
+     "s": 208.4,
+     "e": 212.85,
      "t": "In Puglia, Primitivo is genetically the same as Zinfandel,"
     },
     {
-     "s": 216.89,
-     "e": 220.2,
+     "s": 212.85,
+     "e": 216.35,
      "t": "and Castel del Monte uses Nero di Troia."
     },
     {
-     "s": 221.59,
-     "e": 222.22,
+     "s": 216.84,
+     "e": 217.75,
      "t": "And the islands."
     },
     {
-     "s": 222.22,
-     "e": 226.43,
+     "s": 217.75,
+     "e": 222.53,
      "t": "Etna was Sicily's first DOC, in 1968."
     },
     {
-     "s": 226.43,
-     "e": 230.97,
+     "s": 222.53,
+     "e": 227.01,
      "t": "Etna Rosso is at least eighty percent Nerello Mascalese."
     },
     {
-     "s": 231.11,
-     "e": 235.88,
+     "s": 227.21,
+     "e": 231.47,
      "t": "Etna Bianco Superiore must be at least eighty percent Carricante,"
     },
     {
-     "s": 236.86,
-     "e": 239.81,
+     "s": 231.47,
+     "e": 235.39,
      "t": "and it may come only from Milo, on the eastern slope."
     },
     {
-     "s": 239.81,
-     "e": 245.92,
+     "s": 235.39,
+     "e": 241.13,
      "t": "Cerasuolo di Vittoria, Nero d'Avola with Frappato, is Sicily's only DOCG."
     },
     {
-     "s": 247.31,
-     "e": 252.4,
+     "s": 242.13,
+     "e": 247.23,
      "t": "On the island of Pantelleria, Zibibbo, which is Muscat of Alexandria,"
     },
     {
-     "s": 252.53,
-     "e": 258.02,
+     "s": 247.23,
+     "e": 252.91,
      "t": "is dried for the Passito, and the bush-vine tradition there is listed by UNESCO."
     },
     {
-     "s": 258.14,
-     "e": 264.74,
+     "s": 253.02,
+     "e": 259.76,
      "t": "And in Marsala, the Vergine style is dry, aged in solera for at least five years."
     },
     {
-     "s": 265.89,
-     "e": 269.32,
+     "s": 260.2,
+     "e": 263.88,
      "t": "So when you think of Italy, think in names and numbers."
     },
     {
-     "s": 269.32,
-     "e": 271.88,
+     "s": 263.9,
+     "e": 266.51,
      "t": "One hundred eighty-one in Barolo."
     },
     {
-     "s": 271.96,
-     "e": 274.64,
+     "s": 266.77,
+     "e": 269.62,
      "t": "Eleven UGAs in Chianti Classico."
     },
     {
-     "s": 274.77,
-     "e": 277.22,
+     "s": 269.62,
+     "e": 272.38,
      "t": "Eighty percent Carricante from Milo."
     },
     {
-     "s": 277.29,
-     "e": 280.51,
+     "s": 272.59,
+     "e": 275.19,
      "t": "That is how Italy stays in your memory."
     }
    ],
@@ -11728,179 +11728,179 @@
      "title": "Introduction"
     },
     {
-     "t": 16.39,
+     "t": 16.17,
      "title": "Piedmont · Barolo, Barbaresco and the north"
     },
     {
-     "t": 63.04,
+     "t": 61.75,
      "title": "Lombardy · Valtellina, Franciacorta, Lugana"
     },
     {
-     "t": 105.59,
+     "t": 103.8,
      "title": "Veneto · Soave and Prosecco Superiore"
     },
     {
-     "t": 129.05,
+     "t": 126.29,
      "title": "Tuscany · UGAs, Pievi and the coast"
     },
     {
-     "t": 183.23,
+     "t": 181.77,
      "title": "Umbria · Montefalco Sagrantino"
     },
     {
-     "t": 198.09,
+     "t": 194.05,
      "title": "The south · Aglianico, Gaglioppo, Primitivo"
     },
     {
-     "t": 221.44,
+     "t": 216.69,
      "title": "The islands · Etna, Vittoria, Pantelleria, Marsala"
     },
     {
-     "t": 265.74,
+     "t": 260.05,
      "title": "In closing"
     }
    ],
    "places": [
     {
-     "t": 17.11,
+     "t": 16.87,
      "name": "Piedmont",
      "map": "map-italy",
      "point": "piedmont"
     },
     {
-     "t": 17.66,
+     "t": 17.48,
      "name": "Barolo",
      "map": "map-piemonte",
      "point": "barolo"
     },
     {
-     "t": 25.86,
+     "t": 25.63,
      "name": "Barbaresco",
      "map": "map-piemonte",
      "point": "barbaresco"
     },
     {
-     "t": 38.06,
+     "t": 37.78,
      "name": "Serralunga d'Alba",
      "map": "map-piemonte",
      "point": "serralunga"
     },
     {
-     "t": 49.72,
+     "t": 49.17,
      "name": "Gattinara",
      "map": "map-piemonte",
      "point": "gattinara"
     },
     {
-     "t": 57.21,
+     "t": 55.89,
      "name": "Nizza",
      "map": "map-piemonte",
      "point": "nizza"
     },
     {
-     "t": 64.05,
+     "t": 62.81,
      "name": "Valtellina",
      "map": "map-italy",
      "point": "valtellina"
     },
     {
-     "t": 76.51,
+     "t": 75.26,
      "name": "Franciacorta",
      "map": "map-lombardy",
      "point": "franciacorta"
     },
     {
-     "t": 99.48,
+     "t": 98.11,
      "name": "Lugana",
      "map": "map-lombardy",
      "point": "lugana"
     },
     {
-     "t": 107.95,
+     "t": 106.42,
      "name": "Verona",
      "map": "map-veneto",
      "point": "verona"
     },
     {
-     "t": 114.12,
+     "t": 112.55,
      "name": "Conegliano",
      "map": "map-veneto",
      "point": "conegliano"
     },
     {
-     "t": 114.84,
+     "t": 113.21,
      "name": "Valdobbiadene",
      "map": "map-veneto",
      "point": "valdo"
     },
     {
-     "t": 134.49,
+     "t": 132.32,
      "name": "Panzano",
      "map": "map-tuscany",
      "point": "panzano"
     },
     {
-     "t": 135.76,
+     "t": 133.57,
      "name": "Radda",
      "map": "map-tuscany",
      "point": "radda"
     },
     {
-     "t": 136.5,
+     "t": 134.19,
      "name": "Gaiole",
      "map": "map-tuscany",
      "point": "gaiole"
     },
     {
-     "t": 149.86,
+     "t": 147.17,
      "name": "Montalcino",
      "map": "map-tuscany",
      "point": "v-montalcino"
     },
     {
-     "t": 172.25,
+     "t": 168.9,
      "name": "Bolgheri",
      "map": "map-tuscany",
      "point": "bolgheri"
     },
     {
-     "t": 199.8,
+     "t": 196.19,
      "name": "Taurasi",
      "map": "map-southitaly",
      "point": "taurasi"
     },
     {
-     "t": 209.73,
+     "t": 206.25,
      "name": "Cirò",
      "map": "map-southitaly",
      "point": "ciro"
     },
     {
-     "t": 217.0,
+     "t": 213.04,
      "name": "Castel del Monte",
      "map": "map-southitaly",
      "point": "casteldelmonte"
     },
     {
-     "t": 237.91,
+     "t": 233.29,
      "name": "Milo",
      "map": "map-sicily",
      "point": "milo"
     },
     {
-     "t": 239.81,
+     "t": 235.39,
      "name": "Cerasuolo di Vittoria",
      "map": "map-sicily",
      "point": "vittoria"
     },
     {
-     "t": 247.94,
+     "t": 242.81,
      "name": "Pantelleria",
      "map": "map-sicily",
      "point": "pantelleria"
     },
     {
-     "t": 258.3,
+     "t": 253.2,
      "name": "Marsala",
      "map": "map-sicily",
      "point": "marsala"
@@ -11914,342 +11914,342 @@
    "country": "Advanced · The details",
    "art": "terroir-es-07",
    "video": "essays/adv-iberia.mp4",
-   "duration": 265.72,
+   "duration": 261.82,
    "free": false,
    "cues": [
     {
-     "s": 2.8,
-     "e": 10.44,
+     "s": 0.0,
+     "e": 5.7,
      "t": "Let me take you to the Iberian Peninsula, and let me tell you the things"
     },
     {
-     "s": 10.44,
-     "e": 12.85,
+     "s": 6.23,
+     "e": 10.69,
      "t": "that only a careful student remembers."
     },
     {
-     "s": 13.81,
-     "e": 19.47,
+     "s": 11.18,
+     "e": 16.64,
      "t": "Spain has only two DOCa, the highest category: Rioja and Priorat."
     },
     {
-     "s": 19.47,
-     "e": 24.45,
+     "s": 16.64,
+     "e": 22.21,
      "t": "Rioja changed its rules to speak about place, not only about time."
     },
     {
-     "s": 24.68,
-     "e": 32.21,
+     "s": 22.41,
+     "e": 29.78,
      "t": "Since 2017 and 2018, a label can say Viñedo Singular, a single vineyard,"
     },
     {
-     "s": 32.21,
-     "e": 39.13,
+     "s": 29.78,
+     "e": 36.69,
      "t": "Vino de Municipio, a village wine, or Vino de Zona, a wine from one of the subzones."
     },
     {
-     "s": 39.51,
-     "e": 41.41,
+     "s": 36.85,
+     "e": 39.09,
      "t": "Time still matters, of course."
     },
     {
-     "s": 42.38,
-     "e": 46.88,
+     "s": 39.47,
+     "e": 44.18,
      "t": "A red Gran Reserva needs sixty months in total, with at least twenty-four"
     },
     {
-     "s": 46.88,
-     "e": 49.43,
+     "s": 44.18,
+     "e": 47.43,
      "t": "months in oak and twenty-four in bottle."
     },
     {
-     "s": 50.64,
-     "e": 51.33,
+     "s": 48.4,
+     "e": 49.22,
      "t": "Now Catalonia."
     },
     {
-     "s": 51.33,
-     "e": 54.62,
+     "s": 49.22,
+     "e": 52.49,
      "t": "Priorat grows old Garnacha and Cariñena on slate."
     },
     {
-     "s": 54.62,
-     "e": 60.46,
+     "s": 52.49,
+     "e": 58.69,
      "t": "In Penedès, the most ambitious Cava is called Cava de Paraje Calificado,"
     },
     {
-     "s": 61.0,
-     "e": 64.6,
+     "s": 58.69,
+     "e": 62.75,
      "t": "from a single site, aged at least thirty-six months, and,"
     },
     {
-     "s": 64.6,
-     "e": 70.53,
+     "s": 62.75,
+     "e": 68.9,
      "t": "like Cava Gran Reserva, it may only be Brut Nature, Extra Brut or Brut."
     },
     {
-     "s": 70.64,
-     "e": 73.55,
+     "s": 69.17,
+     "e": 71.87,
      "t": "But some of the great growers left the Cava DO."
     },
     {
-     "s": 73.77,
-     "e": 79.15,
+     "s": 72.07,
+     "e": 77.5,
      "t": "In 2019 they formed Corpinnat, the heart of Penedès: organic grapes,"
     },
     {
-     "s": 79.15,
-     "e": 81.01,
+     "s": 77.5,
+     "e": 79.71,
      "t": "picked by hand, and long ageing."
     },
     {
-     "s": 81.01,
-     "e": 82.94,
+     "s": 79.71,
+     "e": 82.29,
      "t": "Gramona is one of its founders."
     },
     {
-     "s": 83.78,
-     "e": 85.88,
+     "s": 82.59,
+     "e": 84.74,
      "t": "Go northwest, to green Spain."
     },
     {
-     "s": 85.88,
-     "e": 90.73,
+     "s": 84.74,
+     "e": 89.79,
      "t": "Bierzo and Ribeira Sacra are the home of Mencía, and the terraces of Ribeira"
     },
     {
-     "s": 90.73,
-     "e": 93.46,
+     "s": 89.79,
+     "e": 92.92,
      "t": "Sacra are among the steepest in the country."
     },
     {
-     "s": 93.91,
-     "e": 98.94,
+     "s": 93.39,
+     "e": 98.04,
      "t": "In the Bierzo village of Corullón, on slate, Álvaro Palacios and his nephew"
     },
     {
-     "s": 98.94,
-     "e": 101.17,
+     "s": 98.04,
+     "e": 100.8,
      "t": "Ricardo Pérez founded Descendientes de J."
     },
     {
-     "s": 101.17,
-     "e": 102.75,
+     "s": 100.8,
+     "e": 102.48,
      "t": "Palacios in 1998."
     },
     {
-     "s": 102.75,
-     "e": 106.83,
+     "s": 102.48,
+     "e": 106.42,
      "t": "Valdeorras, in Galicia, is famous for Godello."
     },
     {
-     "s": 106.83,
-     "e": 112.91,
+     "s": 106.77,
+     "e": 112.35,
      "t": "And on the Basque coast, Txakoli is a light, spritzy white from Hondarrabi Zuri."
     },
     {
-     "s": 114.37,
-     "e": 116.08,
+     "s": 113.2,
+     "e": 114.99,
      "t": "Now the south, and Sherry."
     },
     {
-     "s": 116.08,
-     "e": 119.8,
+     "s": 114.99,
+     "e": 119.12,
      "t": "Manzanilla is the biological wine of Sanlúcar de Barrameda,"
     },
     {
-     "s": 119.82,
-     "e": 120.74,
+     "s": 119.18,
+     "e": 120.29,
      "t": "aged under flor."
     },
     {
-     "s": 120.74,
-     "e": 124.87,
+     "s": 120.29,
+     "e": 124.25,
      "t": "Amontillado starts under flor and then ages oxidatively."
     },
     {
-     "s": 124.87,
-     "e": 129.09,
+     "s": 124.25,
+     "e": 128.51,
      "t": "Palo Cortado begins like a Fino but develops like an Oloroso."
     },
     {
-     "s": 129.09,
-     "e": 134.42,
+     "s": 128.51,
+     "e": 133.65,
      "t": "Pedro Ximénez is never below two hundred fifty grams of sugar per liter,"
     },
     {
-     "s": 134.81,
-     "e": 136.24,
+     "s": 133.65,
+     "e": 135.78,
      "t": "often more than four hundred."
     },
     {
-     "s": 136.24,
-     "e": 140.47,
+     "s": 135.78,
+     "e": 140.62,
      "t": "On the label, VOS means an average age of more than twenty years,"
     },
     {
-     "s": 140.47,
-     "e": 145.06,
+     "s": 140.62,
+     "e": 144.83,
      "t": "and VORS more than thirty, and only Amontillado, Oloroso,"
     },
     {
-     "s": 145.06,
-     "e": 148.56,
+     "s": 144.83,
+     "e": 148.61,
      "t": "Palo Cortado and Pedro Ximénez may use them."
     },
     {
-     "s": 148.84,
-     "e": 153.09,
+     "s": 148.81,
+     "e": 153.48,
      "t": "Next door, in Córdoba, Montilla-Moriles is a separate DO,"
     },
     {
-     "s": 153.47,
-     "e": 158.11,
+     "s": 153.48,
+     "e": 157.98,
      "t": "where Pedro Ximénez makes finos, often without fortification."
     },
     {
-     "s": 158.42,
-     "e": 161.21,
+     "s": 158.24,
+     "e": 161.6,
      "t": "Alvear has been there since 1729."
     },
     {
-     "s": 162.11,
-     "e": 163.14,
+     "s": 162.14,
+     "e": 162.9,
      "t": "And now Portugal."
     },
     {
-     "s": 163.14,
-     "e": 167.83,
+     "s": 162.9,
+     "e": 167.85,
      "t": "In Port, Vintage is bottled two to three years after one harvest,"
     },
     {
-     "s": 168.39,
-     "e": 171.36,
+     "s": 167.85,
+     "e": 171.19,
      "t": "and it is the only style that really ages in the bottle."
     },
     {
-     "s": 171.69,
-     "e": 175.23,
+     "s": 171.52,
+     "e": 175.43,
      "t": "A Late Bottled Vintage spends four to six years in wood."
     },
     {
-     "s": 176.19,
-     "e": 179.88,
+     "s": 175.59,
+     "e": 179.76,
      "t": "A Single Quinta Vintage comes from one harvest and one estate,"
     },
     {
-     "s": 180.42,
-     "e": 183.28,
+     "s": 179.76,
+     "e": 182.42,
      "t": "often in a year the house did not declare."
     },
     {
-     "s": 183.28,
-     "e": 187.36,
+     "s": 182.42,
+     "e": 187.03,
      "t": "For tawnies, the oldest age indication is forty years."
     },
     {
-     "s": 188.22,
-     "e": 192.99,
+     "s": 187.39,
+     "e": 191.38,
      "t": "In the Dão, on granite, the reds are led by Touriga Nacional,"
     },
     {
-     "s": 193.46,
-     "e": 195.3,
+     "s": 191.38,
+     "e": 194.32,
      "t": "and the great white grape is Encruzado."
     },
     {
-     "s": 195.3,
-     "e": 199.84,
+     "s": 194.32,
+     "e": 198.79,
      "t": "In Bairrada, on clay and limestone, the red grape is Baga,"
     },
     {
-     "s": 199.84,
-     "e": 203.33,
+     "s": 198.79,
+     "e": 202.1,
      "t": "and the region is also important for sparkling wine."
     },
     {
-     "s": 203.33,
-     "e": 209.33,
+     "s": 202.32,
+     "e": 207.86,
      "t": "Near Lisbon, Colares is a small miracle: ungrafted Ramisco vines planted"
     },
     {
-     "s": 209.33,
-     "e": 212.2,
+     "s": 207.86,
+     "e": 211.0,
      "t": "in sand, where phylloxera could never live."
     },
     {
-     "s": 212.2,
-     "e": 217.75,
+     "s": 211.0,
+     "e": 215.58,
      "t": "In Setúbal, Moscatel is fortified, and the rare pink-skinned version is"
     },
     {
-     "s": 217.75,
-     "e": 219.47,
+     "s": 215.58,
+     "e": 217.72,
      "t": "called Moscatel Roxo."
     },
     {
-     "s": 220.4,
-     "e": 225.88,
+     "s": 217.89,
+     "e": 223.2,
      "t": "In the far north, Monção e Melgaço, on the Minho River across from Spain,"
     },
     {
-     "s": 226.08,
-     "e": 228.81,
+     "s": 223.2,
+     "e": 226.17,
      "t": "makes the fullest Alvarinho of Vinho Verde."
     },
     {
-     "s": 229.38,
-     "e": 230.04,
+     "s": 226.67,
+     "e": 227.34,
      "t": "And Madeira."
     },
     {
-     "s": 230.04,
-     "e": 234.77,
+     "s": 227.34,
+     "e": 232.22,
      "t": "A varietal Madeira must be at least eighty-five percent of the named grape."
     },
     {
-     "s": 235.09,
-     "e": 239.98,
+     "s": 232.29,
+     "e": 236.89,
      "t": "From driest to sweetest: Sercial, Verdelho, Boal and Malvasia."
     },
     {
-     "s": 239.98,
-     "e": 246.36,
+     "s": 236.89,
+     "e": 243.5,
      "t": "A Colheita needs five years in cask, and a Frasqueira, also called Garrafeira,"
     },
     {
-     "s": 246.74,
-     "e": 248.03,
+     "s": 243.5,
+     "e": 244.97,
      "t": "needs at least twenty."
     },
     {
-     "s": 248.93,
-     "e": 251.43,
+     "s": 245.89,
+     "e": 248.21,
      "t": "So remember Iberia by its rules."
     },
     {
-     "s": 251.43,
-     "e": 254.12,
+     "s": 248.21,
+     "e": 251.29,
      "t": "Sixty months for a Rioja Gran Reserva."
     },
     {
-     "s": 254.48,
-     "e": 256.58,
+     "s": 251.29,
+     "e": 253.44,
      "t": "Thirty-six months for a Paraje."
     },
     {
-     "s": 257.07,
-     "e": 259.85,
+     "s": 253.55,
+     "e": 257.03,
      "t": "Twenty and thirty years for VOS and VORS."
     },
     {
-     "s": 260.05,
-     "e": 262.31,
+     "s": 257.03,
+     "e": 259.47,
      "t": "Twenty years in cask for Frasqueira."
     },
     {
-     "s": 263.34,
-     "e": 264.9,
+     "s": 259.71,
+     "e": 261.56,
      "t": "Those numbers are your map."
     }
    ],
@@ -12259,113 +12259,113 @@
      "title": "Introduction"
     },
     {
-     "t": 13.66,
+     "t": 11.03,
      "title": "Spain · Two DOCa, and a new language of place"
     },
     {
-     "t": 50.49,
+     "t": 48.25,
      "title": "Catalonia · Priorat, Paraje and Corpinnat"
     },
     {
-     "t": 83.63,
+     "t": 82.44,
      "title": "Green Spain · Mencía, Godello, Txakoli"
     },
     {
-     "t": 114.22,
+     "t": 113.05,
      "title": "Sherry · Flor, oxygen and age"
     },
     {
-     "t": 161.96,
+     "t": 161.99,
      "title": "Port · Four ways to bottle time"
     },
     {
-     "t": 188.07,
+     "t": 187.24,
      "title": "Portugal · Dão, Bairrada, Colares, Setúbal, Monção"
     },
     {
-     "t": 229.23,
+     "t": 226.52,
      "title": "Madeira · Driest to sweetest"
     },
     {
-     "t": 248.78,
+     "t": 245.74,
      "title": "In closing"
     }
    ],
    "places": [
     {
-     "t": 51.33,
+     "t": 49.22,
      "name": "Priorat",
      "map": "map-catalunya",
      "point": "priorat"
     },
     {
-     "t": 54.69,
+     "t": 52.65,
      "name": "Penedès",
      "map": "map-catalunya",
      "point": "penedes"
     },
     {
-     "t": 85.88,
+     "t": 84.74,
      "name": "Bierzo",
      "map": "map-spain",
      "point": "bierzor"
     },
     {
-     "t": 86.54,
+     "t": 85.49,
      "name": "Ribeira Sacra",
      "map": "map-galicia",
      "point": "sacra"
     },
     {
-     "t": 102.75,
+     "t": 102.48,
      "name": "Valdeorras",
      "map": "map-galicia",
      "point": "valdeorras"
     },
     {
-     "t": 109.08,
+     "t": 108.18,
      "name": "Txakoli",
      "map": "map-spain",
      "point": "txakoli"
     },
     {
-     "t": 118.01,
+     "t": 117.15,
      "name": "Sanlúcar de Barrameda",
      "map": "map-jerez",
      "point": "sanlucar"
     },
     {
-     "t": 150.75,
+     "t": 151.13,
      "name": "Montilla-Moriles",
      "map": "map-spain",
      "point": "montilla"
     },
     {
-     "t": 188.38,
+     "t": 187.56,
      "name": "Dão",
      "map": "map-portugal",
      "point": "dao"
     },
     {
-     "t": 195.49,
+     "t": 194.44,
      "name": "Bairrada",
      "map": "map-portugal",
      "point": "bairradap"
     },
     {
-     "t": 204.43,
+     "t": 203.54,
      "name": "Colares",
      "map": "map-portugal",
      "point": "colares"
     },
     {
-     "t": 212.3,
+     "t": 211.09,
      "name": "Setúbal",
      "map": "map-portugal",
      "point": "setubal"
     },
     {
-     "t": 221.39,
+     "t": 219.27,
      "name": "Monção e Melgaço",
      "map": "map-vinhoverde",
      "point": "moncao"
@@ -12379,322 +12379,322 @@
    "country": "Advanced · The details",
    "art": "terroir-de-05",
    "video": "essays/adv-germanic.mp4",
-   "duration": 249.35,
+   "duration": 271.91,
    "free": false,
    "cues": [
     {
-     "s": 0.0,
-     "e": 7.9,
+     "s": 0.48,
+     "e": 5.33,
      "t": "Let me tell you about the German-speaking world of wine, where the details"
     },
     {
-     "s": 7.9,
-     "e": 13.17,
+     "s": 5.33,
+     "e": 13.88,
      "t": "are written in long words, and every long word means something precise."
     },
     {
-     "s": 13.68,
-     "e": 15.93,
+     "s": 14.72,
+     "e": 16.89,
      "t": "Germany has thirteen wine regions."
     },
     {
-     "s": 15.93,
-     "e": 20.12,
+     "s": 16.89,
+     "e": 21.56,
      "t": "Rheinhessen is the largest, then the Pfalz, Baden and Württemberg."
     },
     {
-     "s": 20.12,
-     "e": 25.7,
+     "s": 21.56,
+     "e": 27.3,
      "t": "The Ahr, one of the smallest, about five hundred thirty-five hectares,"
     },
     {
-     "s": 25.7,
-     "e": 29.83,
+     "s": 27.3,
+     "e": 31.67,
      "t": "is a red-wine region led by Spätburgunder on steep slopes."
     },
     {
-     "s": 29.83,
-     "e": 34.91,
+     "s": 31.67,
+     "e": 36.57,
      "t": "In Baden, the Kaiserstuhl is an extinct volcano covered in loess,"
     },
     {
-     "s": 34.91,
-     "e": 36.46,
+     "s": 36.57,
+     "e": 39.24,
      "t": "the warmest corner of Germany."
     },
     {
-     "s": 36.46,
-     "e": 41.3,
+     "s": 40.06,
+     "e": 45.1,
      "t": "In Franken, Silvaner grows on Muschelkalk, shell limestone,"
     },
     {
-     "s": 41.5,
-     "e": 45.65,
+     "s": 45.1,
+     "e": 49.35,
      "t": "and the wine comes in the flat Bocksbeutel bottle, with the Würzburger Stein"
     },
     {
-     "s": 45.65,
-     "e": 47.8,
+     "s": 49.35,
+     "e": 51.38,
      "t": "as its most famous site."
     },
     {
-     "s": 48.18,
-     "e": 51.9,
+     "s": 51.93,
+     "e": 55.97,
      "t": "And in Württemberg, about two thirds of the vineyards are red,"
     },
     {
-     "s": 51.9,
-     "e": 56.73,
+     "s": 55.97,
+     "e": 60.48,
      "t": "with Trollinger, which is the same grape as Schiava, and Lemberger,"
     },
     {
-     "s": 56.73,
-     "e": 58.4,
+     "s": 60.48,
+     "e": 62.1,
      "t": "which is Blaufränkisch."
     },
     {
-     "s": 58.85,
-     "e": 59.61,
+     "s": 63.08,
+     "e": 64.43,
      "t": "Now the ladders."
     },
     {
-     "s": 59.61,
-     "e": 63.4,
+     "s": 64.43,
+     "e": 68.65,
      "t": "The Prädikat ladder is about ripeness: Kabinett, Spätlese,"
     },
     {
-     "s": 63.4,
-     "e": 66.71,
+     "s": 68.65,
+     "e": 71.9,
      "t": "Auslese, Beerenauslese and Trockenbeerenauslese."
     },
     {
-     "s": 66.71,
-     "e": 71.23,
+     "s": 71.9,
+     "e": 76.77,
      "t": "Beerenauslese and Eiswein need at least one hundred ten degrees Oechsle,"
     },
     {
-     "s": 71.23,
-     "e": 74.59,
+     "s": 76.78,
+     "e": 80.13,
      "t": "and Trockenbeerenauslese at least one hundred fifty."
     },
     {
-     "s": 74.99,
-     "e": 81.19,
+     "s": 81.01,
+     "e": 87.43,
      "t": "The VDP ladder is about place: Gutswein, Ortswein, Erste Lage and Grosse Lage."
     },
     {
-     "s": 81.21,
-     "e": 85.73,
+     "s": 87.43,
+     "e": 92.13,
      "t": "A Grosses Gewächs, a GG, is the dry wine from a Grosse Lage,"
     },
     {
-     "s": 85.73,
-     "e": 87.87,
+     "s": 92.13,
+     "e": 94.64,
      "t": "with no more than nine grams of sugar."
     },
     {
-     "s": 88.69,
-     "e": 92.7,
+     "s": 95.14,
+     "e": 99.22,
      "t": "And the German wine law itself was reformed on the twenty-seventh of January"
     },
     {
-     "s": 92.7,
-     "e": 99.23,
+     "s": 99.22,
+     "e": 106.2,
      "t": "2021, with a pyramid of origin that becomes mandatory from the 2026 vintage."
     },
     {
-     "s": 99.23,
-     "e": 103.96,
+     "s": 106.2,
+     "e": 111.03,
      "t": "Under it, an Ortswein may not be released before the fifteenth of December"
     },
     {
-     "s": 103.96,
-     "e": 105.11,
+     "s": 111.03,
+     "e": 112.37,
      "t": "of the harvest year."
     },
     {
-     "s": 105.95,
-     "e": 107.49,
+     "s": 113.32,
+     "e": 114.91,
      "t": "Let's walk the rivers."
     },
     {
-     "s": 107.49,
-     "e": 112.23,
+     "s": 114.91,
+     "e": 119.49,
      "t": "The Mosel, with its tributaries the Saar and the Ruwer, is considered Germany's"
     },
     {
-     "s": 112.23,
-     "e": 114.89,
+     "s": 119.49,
+     "e": 122.89,
      "t": "oldest wine region, planted by the Romans."
     },
     {
-     "s": 114.89,
-     "e": 119.24,
+     "s": 122.89,
+     "e": 127.4,
      "t": "On the Saar, Egon Müller makes the legendary Scharzhofberger."
     },
     {
-     "s": 119.24,
-     "e": 123.47,
+     "s": 127.53,
+     "e": 132.31,
      "t": "On the Ruwer, Maximin Grünhaus is known for its Art Nouveau label and its"
     },
     {
-     "s": 123.47,
-     "e": 126.97,
+     "s": 132.31,
+     "e": 135.62,
      "t": "sites Abtsberg, Herrenberg and Bruderberg."
     },
     {
-     "s": 126.97,
-     "e": 131.18,
+     "s": 135.85,
+     "e": 140.37,
      "t": "In Rheinhessen, the Roter Hang at Nierstein and Nackenheim is a slope of"
     },
     {
-     "s": 131.18,
-     "e": 135.22,
+     "s": 140.37,
+     "e": 144.56,
      "t": "red slate facing the Rhine, and in the south, in the Wonnegau,"
     },
     {
-     "s": 135.22,
-     "e": 139.7,
+     "s": 144.56,
+     "e": 149.76,
      "t": "Keller makes G-Max, one of the most expensive dry Rieslings in Germany."
     },
     {
-     "s": 140.19,
-     "e": 141.44,
+     "s": 150.68,
+     "e": 151.96,
      "t": "Now Austria."
     },
     {
-     "s": 141.55,
-     "e": 145.73,
+     "s": 152.36,
+     "e": 156.84,
      "t": "The system here is called DAC, and the first one was Weinviertel,"
     },
     {
-     "s": 145.73,
-     "e": 148.13,
+     "s": 156.84,
+     "e": 159.55,
      "t": "in 2002, for Grüner Veltliner."
     },
     {
-     "s": 148.13,
-     "e": 152.72,
+     "s": 159.55,
+     "e": 164.73,
      "t": "Kamptal, Kremstal and Traisental are white DACs for Grüner Veltliner and"
     },
     {
-     "s": 152.72,
-     "e": 157.47,
+     "s": 164.73,
+     "e": 169.79,
      "t": "Riesling, and their Reserve wines need at least thirteen percent alcohol."
     },
     {
-     "s": 157.62,
-     "e": 161.89,
+     "s": 170.03,
+     "e": 174.7,
      "t": "On the Kamptal's Heiligenstein, growers like Hirsch and Hiedler make some"
     },
     {
-     "s": 161.89,
-     "e": 163.95,
+     "s": 174.7,
+     "e": 177.05,
      "t": "of Austria's finest Riesling."
     },
     {
-     "s": 164.15,
-     "e": 169.07,
+     "s": 177.15,
+     "e": 183.32,
      "t": "In the Wachau, the Vinea Wachau association uses three words: Steinfeder,"
     },
     {
-     "s": 169.07,
-     "e": 173.14,
+     "s": 183.41,
+     "e": 187.89,
      "t": "up to eleven and a half percent alcohol, Federspiel, up to twelve and a"
     },
     {
-     "s": 173.14,
-     "e": 176.55,
+     "s": 187.89,
+     "e": 191.2,
      "t": "half, and Smaragd, from twelve and a half."
     },
     {
-     "s": 176.74,
-     "e": 181.25,
+     "s": 191.65,
+     "e": 195.99,
      "t": "In Burgenland, Mittelburgenland DAC is Blaufränkisch."
     },
     {
-     "s": 181.41,
-     "e": 185.52,
+     "s": 196.15,
+     "e": 201.1,
      "t": "On the Leithaberg, on limestone and schist facing Lake Neusiedl,"
     },
     {
-     "s": 185.66,
-     "e": 188.82,
+     "s": 201.14,
+     "e": 204.36,
      "t": "the red must be at least eighty-five percent Blaufränkisch."
     },
     {
-     "s": 189.65,
-     "e": 194.78,
+     "s": 204.36,
+     "e": 209.48,
      "t": "In the town of Rust, Ruster Ausbruch is the historic sweet wine of Austria,"
     },
     {
-     "s": 194.93,
-     "e": 199.93,
+     "s": 209.48,
+     "e": 215.69,
      "t": "between Beerenauslese and Trockenbeerenauslese, with a minimum of twenty-seven degrees KMW."
     },
     {
-     "s": 199.93,
-     "e": 205.68,
+     "s": 215.69,
+     "e": 222.49,
      "t": "South of Vienna, the Thermenregion became a DAC in 2023, famous for two"
     },
     {
-     "s": 205.68,
-     "e": 210.2,
+     "s": 222.49,
+     "e": 227.49,
      "t": "native whites, Zierfandler and Rotgipfler, around Gumpoldskirchen."
     },
     {
-     "s": 210.2,
-     "e": 214.63,
+     "s": 227.65,
+     "e": 233.03,
      "t": "In Styria, Südsteiermark is about Sauvignon Blanc, Morillon,"
     },
     {
-     "s": 214.63,
-     "e": 218.33,
+     "s": 233.03,
+     "e": 237.05,
      "t": "which is Chardonnay, and Gelber Muskateller, while Weststeiermark makes"
     },
     {
-     "s": 218.33,
-     "e": 220.6,
+     "s": 237.05,
+     "e": 240.05,
      "t": "the pink Schilcher from Blauer Wildbacher."
     },
     {
-     "s": 221.44,
-     "e": 226.77,
+     "s": 240.35,
+     "e": 245.99,
      "t": "And in Vienna itself, Wiener Gemischter Satz is a field blend: several varieties"
     },
     {
-     "s": 226.77,
-     "e": 230.92,
+     "s": 245.99,
+     "e": 250.87,
      "t": "planted, picked and fermented together, where the largest variety may not"
     },
     {
-     "s": 230.92,
-     "e": 231.99,
+     "s": 250.87,
+     "e": 252.13,
      "t": "be more than half."
     },
     {
-     "s": 232.85,
-     "e": 236.81,
+     "s": 253.05,
+     "e": 257.52,
      "t": "So think of Germany and Austria as two ladders and many rivers."
     },
     {
-     "s": 236.86,
-     "e": 239.97,
+     "s": 257.87,
+     "e": 261.71,
      "t": "One ladder for ripeness, one ladder for place."
     },
     {
-     "s": 239.97,
-     "e": 242.48,
+     "s": 261.76,
+     "e": 264.88,
      "t": "One hundred ten and one hundred fifty Oechsle."
     },
     {
-     "s": 242.48,
-     "e": 245.59,
+     "s": 264.88,
+     "e": 267.23,
      "t": "Eleven and a half, twelve and a half."
     },
     {
-     "s": 245.59,
-     "e": 249.06,
+     "s": 267.23,
+     "e": 271.01,
      "t": "Learn the numbers, and the long words become easy."
     }
    ],
@@ -12704,159 +12704,159 @@
      "title": "Introduction"
     },
     {
-     "t": 13.53,
+     "t": 14.57,
      "title": "Germany · Thirteen regions"
     },
     {
-     "t": 58.7,
+     "t": 62.93,
      "title": "Germany · Two ladders and a new law"
     },
     {
-     "t": 105.8,
+     "t": 113.17,
      "title": "The rivers · Mosel, Saar, Ruwer and the Roter Hang"
     },
     {
-     "t": 140.04,
+     "t": 150.53,
      "title": "Austria · DACs and the Wachau words"
     },
     {
-     "t": 176.59,
+     "t": 191.5,
      "title": "Burgenland, Vienna, Styria · Blaufränkisch, Ausbruch and Gemischter Satz"
     },
     {
-     "t": 232.7,
+     "t": 252.9,
      "title": "In closing"
     }
    ],
    "places": [
     {
-     "t": 15.93,
+     "t": 16.89,
      "name": "Rheinhessen",
      "map": "map-germany",
      "point": "rheinhessen"
     },
     {
-     "t": 18.23,
+     "t": 19.55,
      "name": "Pfalz",
      "map": "map-germany",
      "point": "pfalz"
     },
     {
-     "t": 18.81,
+     "t": 20.16,
      "name": "Baden",
      "map": "map-germany",
      "point": "baden"
     },
     {
-     "t": 19.55,
+     "t": 21.06,
      "name": "Württemberg",
      "map": "map-germany",
      "point": "wurttemberg"
     },
     {
-     "t": 20.12,
+     "t": 21.56,
      "name": "Ahr",
      "map": "map-germany",
      "point": "ahr"
     },
     {
-     "t": 31.31,
+     "t": 33.36,
      "name": "Kaiserstuhl",
      "map": "map-sgermany",
      "point": "kaiserstuhl"
     },
     {
-     "t": 36.57,
+     "t": 40.18,
      "name": "Franken",
      "map": "map-germany",
      "point": "franken"
     },
     {
-     "t": 107.49,
+     "t": 114.91,
      "name": "Mosel",
      "map": "map-germany",
      "point": "moselg"
     },
     {
-     "t": 128.78,
+     "t": 138.27,
      "name": "Nierstein",
      "map": "map-rheinhessen",
      "point": "nierstein"
     },
     {
-     "t": 129.65,
+     "t": 139.07,
      "name": "Nackenheim",
      "map": "map-rheinhessen",
      "point": "nackenheim"
     },
     {
-     "t": 144.59,
+     "t": 155.7,
      "name": "Weinviertel",
      "map": "map-austria",
      "point": "weinviertel"
     },
     {
-     "t": 148.13,
+     "t": 159.55,
      "name": "Kamptal",
      "map": "map-austria",
      "point": "kamptala"
     },
     {
-     "t": 149.08,
+     "t": 160.47,
      "name": "Kremstal",
      "map": "map-austria",
      "point": "kremstala"
     },
     {
-     "t": 149.82,
+     "t": 161.35,
      "name": "Traisental",
      "map": "map-danube",
      "point": "traisen"
     },
     {
-     "t": 164.29,
+     "t": 177.3,
      "name": "Wachau",
      "map": "map-austria",
      "point": "wachaua"
     },
     {
-     "t": 177.78,
+     "t": 192.95,
      "name": "Mittelburgenland",
      "map": "map-austria",
      "point": "mittelburgenland"
     },
     {
-     "t": 181.58,
+     "t": 196.33,
      "name": "Leithaberg",
      "map": "map-burgenland",
      "point": "leithaberg"
     },
     {
-     "t": 190.27,
+     "t": 204.92,
      "name": "Rust",
      "map": "map-burgenland",
      "point": "rust"
     },
     {
-     "t": 201.88,
+     "t": 217.56,
      "name": "Thermenregion",
      "map": "map-austria",
      "point": "thermen"
     },
     {
-     "t": 211.44,
+     "t": 229.26,
      "name": "Südsteiermark",
      "map": "map-austria",
      "point": "suedsteiermark"
     },
     {
-     "t": 217.41,
+     "t": 235.98,
      "name": "Weststeiermark",
      "map": "map-austria",
      "point": "weststeiermark"
     },
     {
-     "t": 200.43,
+     "t": 216.07,
      "name": "Vienna",
      "map": "map-burgenland",
      "point": "a-vienna"
@@ -12870,337 +12870,337 @@
    "country": "Advanced · The details",
    "art": "terroir-sv-05",
    "video": "essays/adv-usa.mp4",
-   "duration": 264.08,
+   "duration": 305.51,
    "free": false,
    "cues": [
     {
-     "s": 2.28,
-     "e": 8.89,
+     "s": 0.28,
+     "e": 7.07,
      "t": "Let me tell you about American wine, where the rules are few,"
     },
     {
-     "s": 8.98,
-     "e": 13.52,
+     "s": 7.37,
+     "e": 11.88,
      "t": "but the places are many, and the Advanced exam loves both."
     },
     {
-     "s": 14.1,
-     "e": 15.06,
+     "s": 12.39,
+     "e": 13.79,
      "t": "Start with the label."
     },
     {
-     "s": 15.06,
-     "e": 19.53,
+     "s": 13.79,
+     "e": 18.37,
      "t": "In the United States, a grape name on the label means at least seventy-five"
     },
     {
-     "s": 19.53,
-     "e": 20.54,
+     "s": 18.37,
+     "e": 19.5,
      "t": "percent of that grape."
     },
     {
-     "s": 20.54,
-     "e": 24.16,
+     "s": 19.5,
+     "e": 23.8,
      "t": "A county name means at least seventy-five percent from that county."
     },
     {
-     "s": 24.16,
-     "e": 30.35,
+     "s": 23.8,
+     "e": 29.67,
      "t": "An AVA, an American Viticultural Area, means at least eighty-five percent"
     },
     {
-     "s": 30.35,
-     "e": 31.62,
+     "s": 29.67,
+     "e": 31.11,
      "t": "from that AVA."
     },
     {
-     "s": 32.22,
-     "e": 36.95,
+     "s": 31.58,
+     "e": 37.25,
      "t": "And a vintage date with an AVA means at least ninety-five percent from that year."
     },
     {
-     "s": 37.46,
-     "e": 41.95,
+     "s": 37.6,
+     "e": 42.4,
      "t": "Estate Bottled is stricter: the winery must be in the AVA,"
     },
     {
-     "s": 42.29,
-     "e": 45.84,
+     "s": 42.66,
+     "e": 46.53,
      "t": "the grapes must come from land it owns or controls there,"
     },
     {
-     "s": 46.18,
-     "e": 49.53,
+     "s": 46.62,
+     "e": 50.9,
      "t": "and everything from crush to bottling must happen on its premises."
     },
     {
-     "s": 49.53,
-     "e": 54.27,
+     "s": 51.05,
+     "e": 56.48,
      "t": "Oregon goes further than federal law, and an Oregon AVA wine must be one"
     },
     {
-     "s": 54.27,
-     "e": 58.58,
+     "s": 56.48,
+     "e": 61.55,
      "t": "hundred percent Oregon grapes, at least ninety-five percent from the AVA."
     },
     {
-     "s": 58.58,
-     "e": 65.06,
+     "s": 62.39,
+     "e": 67.98,
      "t": "And the word Meritage is a trademark for Bordeaux-style blends from member wineries."
     },
     {
-     "s": 65.65,
-     "e": 66.07,
+     "s": 68.84,
+     "e": 69.43,
      "t": "Now Napa."
     },
     {
-     "s": 66.07,
-     "e": 71.4,
+     "s": 69.43,
+     "e": 75.61,
      "t": "Napa Valley runs from cool Carneros in the south to warm Calistoga in the north."
     },
     {
-     "s": 72.26,
-     "e": 77.33,
+     "s": 76.41,
+     "e": 82.69,
      "t": "Its first sub-AVA was Howell Mountain, in 1983, a volcanic mountain above"
     },
     {
-     "s": 77.33,
-     "e": 81.65,
+     "s": 82.69,
+     "e": 87.73,
      "t": "the fog line, where Randy Dunn makes tannic, long-lived Cabernet."
     },
     {
-     "s": 81.65,
-     "e": 88.3,
+     "s": 87.73,
+     "e": 95.34,
      "t": "Stags Leap District became an AVA in 1989, and Coombsville in 2002."
     },
     {
-     "s": 88.3,
-     "e": 91.77,
+     "s": 95.34,
+     "e": 99.93,
      "t": "In Oakville, on the gravelly benchland, you find To Kalon,"
     },
     {
-     "s": 91.77,
-     "e": 96.43,
+     "s": 99.93,
+     "e": 105.48,
      "t": "Screaming Eagle and Opus One, founded by Robert Mondavi and Baron Philippe"
     },
     {
-     "s": 96.43,
-     "e": 99.69,
+     "s": 105.48,
+     "e": 110.42,
      "t": "de Rothschild, with a first vintage in 1979."
     },
     {
-     "s": 99.69,
-     "e": 104.51,
+     "s": 110.63,
+     "e": 115.94,
      "t": "In Rutherford, André Tchelistcheff made famous the phrase Rutherford dust,"
     },
     {
-     "s": 104.51,
-     "e": 106.17,
+     "s": 115.94,
+     "e": 118.13,
      "t": "for a dusty, cocoa-like tannin."
     },
     {
-     "s": 106.17,
-     "e": 112.29,
+     "s": 118.13,
+     "e": 125.69,
      "t": "Beaulieu Vineyard, founded in 1900, survived Prohibition by making sacramental wine."
     },
     {
-     "s": 112.29,
-     "e": 116.55,
+     "s": 126.09,
+     "e": 130.99,
      "t": "On Spring Mountain, Stony Hill has made long-lived Chardonnay without malolactic"
     },
     {
-     "s": 116.55,
-     "e": 118.82,
+     "s": 130.99,
+     "e": 134.1,
      "t": "fermentation since 1943."
     },
     {
-     "s": 118.82,
-     "e": 126.44,
+     "s": 134.26,
+     "e": 142.43,
      "t": "And remember 1976, the Judgment of Paris: Stag's Leap Wine Cellars 1973"
     },
     {
-     "s": 126.52,
-     "e": 132.13,
+     "s": 142.55,
+     "e": 149.22,
      "t": "Cabernet won the reds, and Chateau Montelena 1973 Chardonnay won the whites."
     },
     {
-     "s": 132.13,
-     "e": 135.48,
+     "s": 149.22,
+     "e": 152.87,
      "t": "Mayacamas, from Mount Veeder, was there too."
     },
     {
-     "s": 136.56,
-     "e": 138.52,
+     "s": 153.92,
+     "e": 156.04,
      "t": "West of Napa is Sonoma."
     },
     {
-     "s": 138.81,
-     "e": 142.07,
+     "s": 156.36,
+     "e": 160.14,
      "t": "The Sonoma Coast is the cool, foggy band along the Pacific."
     },
     {
-     "s": 142.07,
-     "e": 147.01,
+     "s": 160.14,
+     "e": 165.29,
      "t": "Inside it, the Petaluma Gap is defined by the wind and fog that pour in"
     },
     {
-     "s": 147.01,
-     "e": 152.14,
+     "s": 165.29,
+     "e": 170.95,
      "t": "from the ocean, and Fort Ross-Seaview sits on ridge tops above the fog,"
     },
     {
-     "s": 152.14,
-     "e": 153.44,
+     "s": 170.95,
+     "e": 172.44,
      "t": "where Flowers was a pioneer."
     },
     {
-     "s": 153.44,
-     "e": 158.03,
+     "s": 172.44,
+     "e": 178.39,
      "t": "Littorai was founded by Ted Lemon, the first American to run a Burgundy domaine."
     },
     {
-     "s": 158.03,
-     "e": 162.45,
+     "s": 178.39,
+     "e": 184.17,
      "t": "North, in Mendocino, Anderson Valley is cool and perfect for Pinot Noir"
     },
     {
-     "s": 162.45,
-     "e": 163.67,
+     "s": 184.17,
+     "e": 185.68,
      "t": "and sparkling wine."
     },
     {
-     "s": 164.68,
-     "e": 167.29,
+     "s": 186.71,
+     "e": 189.32,
      "t": "Now south, to the Central Coast."
     },
     {
-     "s": 167.29,
-     "e": 169.4,
+     "s": 189.32,
+     "e": 191.56,
      "t": "In Santa Barbara County, the Sta."
     },
     {
-     "s": 169.4,
-     "e": 172.18,
+     "s": 191.56,
+     "e": 194.96,
      "t": "Rita Hills became an AVA in 2001."
     },
     {
-     "s": 172.22,
-     "e": 177.33,
+     "s": 195.24,
+     "e": 200.88,
      "t": "In Santa Maria, Jim Clendenen founded Au Bon Climat in 1982,"
     },
     {
-     "s": 177.33,
-     "e": 179.12,
+     "s": 200.96,
+     "e": 202.78,
      "t": "famous for Bien Nacido Vineyard."
     },
     {
-     "s": 179.12,
-     "e": 184.17,
+     "s": 202.78,
+     "e": 209.51,
      "t": "Paso Robles, with warm days and cold nights, was divided in 2014 into eleven"
     },
     {
-     "s": 184.17,
-     "e": 188.58,
+     "s": 209.51,
+     "e": 214.82,
      "t": "districts, including Adelaida, Templeton Gap, Willow Creek,"
     },
     {
-     "s": 188.58,
-     "e": 189.67,
+     "s": 214.82,
+     "e": 216.69,
      "t": "El Pomar and Creston."
     },
     {
-     "s": 189.67,
-     "e": 195.46,
+     "s": 216.69,
+     "e": 222.99,
      "t": "And Lodi, cooled by the Sacramento Delta, is famous for old-vine Zinfandel."
     },
     {
-     "s": 195.95,
-     "e": 199.72,
+     "s": 223.49,
+     "e": 227.79,
      "t": "In Oregon, the Willamette Valley runs south from Portland,"
     },
     {
-     "s": 199.72,
-     "e": 202.34,
+     "s": 227.97,
+     "e": 230.87,
      "t": "between the Coast Range and the Cascades."
     },
     {
-     "s": 202.34,
-     "e": 205.1,
+     "s": 231.04,
+     "e": 234.49,
      "t": "The Dundee Hills have red volcanic Jory soil."
     },
     {
-     "s": 205.1,
-     "e": 208.18,
+     "s": 234.51,
+     "e": 238.76,
      "t": "Yamhill-Carlton has marine sediment called Willakenzie."
     },
     {
-     "s": 208.18,
-     "e": 212.41,
+     "s": 238.99,
+     "e": 243.98,
      "t": "Eola-Amity Hills are cooled by the Van Duzer winds, which blow through a"
     },
     {
-     "s": 212.41,
-     "e": 217.4,
+     "s": 243.98,
+     "e": 251.27,
      "t": "gap in the Coast Range, and the Van Duzer Corridor became its own AVA in 2018."
     },
     {
-     "s": 217.4,
-     "e": 223.24,
+     "s": 251.54,
+     "e": 257.86,
      "t": "In Washington, Yakima Valley was the first AVA, in 1983, and Red Mountain"
     },
     {
-     "s": 223.24,
-     "e": 224.6,
+     "s": 257.86,
+     "e": 259.46,
      "t": "sits inside it."
     },
     {
-     "s": 224.82,
-     "e": 228.59,
+     "s": 259.74,
+     "e": 264.15,
      "t": "The Walla Walla Valley crosses into Oregon, and inside it,"
     },
     {
-     "s": 228.59,
-     "e": 232.55,
+     "s": 264.33,
+     "e": 269.55,
      "t": "The Rocks District of Milton-Freewater lies entirely in Oregon,"
     },
     {
-     "s": 232.69,
-     "e": 235.74,
+     "s": 269.55,
+     "e": 274.03,
      "t": "with cobblestones where Christophe Baron of Cayuse grows Syrah."
     },
     {
-     "s": 235.74,
-     "e": 241.1,
+     "s": 274.6,
+     "e": 279.72,
      "t": "And far to the east, the Finger Lakes of New York are deep glacial lakes"
     },
     {
-     "s": 241.1,
-     "e": 245.87,
+     "s": 279.72,
+     "e": 286.78,
      "t": "that soften the cold, home of Riesling, with Cayuga Lake and Seneca Lake as AVAs."
     },
     {
-     "s": 245.87,
-     "e": 251.18,
+     "s": 286.99,
+     "e": 291.58,
      "t": "So when you think of America, think of two things: the percentages on the"
     },
     {
-     "s": 251.18,
-     "e": 254.02,
+     "s": 291.58,
+     "e": 295.28,
      "t": "label, and the gaps where the cold air comes in."
     },
     {
-     "s": 254.02,
-     "e": 257.44,
+     "s": 295.28,
+     "e": 298.5,
      "t": "Seventy-five, eighty-five, ninety-five."
     },
     {
-     "s": 257.44,
-     "e": 260.46,
+     "s": 298.5,
+     "e": 302.64,
      "t": "Petaluma Gap, Van Duzer, Templeton Gap."
     },
     {
-     "s": 260.46,
-     "e": 264.08,
+     "s": 302.8,
+     "e": 305.22,
      "t": "That is the American map."
     }
    ],
@@ -13210,187 +13210,187 @@
      "title": "Introduction"
     },
     {
-     "t": 13.95,
+     "t": 12.24,
      "title": "The label · Seventy-five, eighty-five, ninety-five"
     },
     {
-     "t": 65.5,
+     "t": 68.69,
      "title": "Napa Valley · From Carneros to Calistoga"
     },
     {
-     "t": 136.41,
+     "t": 153.77,
      "title": "Sonoma and Mendocino · Fog, wind and ridge tops"
     },
     {
-     "t": 164.53,
+     "t": 186.56,
      "title": "Central Coast and Lodi · Santa Barbara to the Delta"
     },
     {
-     "t": 195.8,
+     "t": 223.34,
      "title": "Oregon and Washington · Jory, Van Duzer and The Rocks"
     },
     {
-     "t": 235.59,
+     "t": 274.45,
      "title": "New York · The Finger Lakes"
     },
     {
-     "t": 245.72,
+     "t": 286.84,
      "title": "In closing"
     }
    ],
    "places": [
     {
-     "t": 67.79,
+     "t": 71.59,
      "name": "Carneros",
      "map": "map-napa",
      "point": "carneros"
     },
     {
-     "t": 69.71,
+     "t": 73.74,
      "name": "Calistoga",
      "map": "map-napa",
      "point": "calistoga"
     },
     {
-     "t": 73.47,
+     "t": 78.06,
      "name": "Howell Mountain",
      "map": "map-napa",
      "point": "howell"
     },
     {
-     "t": 81.65,
+     "t": 87.73,
      "name": "Stags Leap District",
      "map": "map-napa",
      "point": "stagsleap"
     },
     {
-     "t": 85.74,
+     "t": 93.02,
      "name": "Coombsville",
      "map": "map-napa",
      "point": "coombsville"
     },
     {
-     "t": 88.39,
+     "t": 95.49,
      "name": "Oakville",
      "map": "map-napa",
      "point": "oakville"
     },
     {
-     "t": 99.85,
+     "t": 110.72,
      "name": "Rutherford",
      "map": "map-napa",
      "point": "rutherford"
     },
     {
-     "t": 112.39,
+     "t": 126.19,
      "name": "Spring Mountain",
      "map": "map-napa",
      "point": "spring"
     },
     {
-     "t": 133.25,
+     "t": 150.69,
      "name": "Mount Veeder",
      "map": "map-napa",
      "point": "veeder"
     },
     {
-     "t": 143.76,
+     "t": 161.71,
      "name": "Petaluma Gap",
      "map": "map-sonoma",
      "point": "petaluma"
     },
     {
-     "t": 148.75,
+     "t": 167.19,
      "name": "Fort Ross-Seaview",
      "map": "map-sonoma",
      "point": "fortross"
     },
     {
-     "t": 159.51,
+     "t": 180.62,
      "name": "Anderson Valley",
      "map": "map-norcal",
      "point": "anderson"
     },
     {
-     "t": 169.18,
+     "t": 191.29,
      "name": "Sta. Rita Hills",
      "map": "map-centralcoast",
      "point": "starita"
     },
     {
-     "t": 172.28,
+     "t": 195.33,
      "name": "Santa Maria",
      "map": "map-centralcoast",
      "point": "santamaria"
     },
     {
-     "t": 179.12,
+     "t": 202.78,
      "name": "Paso Robles",
      "map": "map-centralcoast",
      "point": "paso"
     },
     {
-     "t": 189.76,
+     "t": 216.83,
      "name": "Lodi",
      "map": "map-norcal",
      "point": "lodi"
     },
     {
-     "t": 202.4,
+     "t": 231.1,
      "name": "Dundee Hills",
      "map": "map-willamette",
      "point": "dundee"
     },
     {
-     "t": 205.1,
+     "t": 234.51,
      "name": "Yamhill-Carlton",
      "map": "map-willamette",
      "point": "yc"
     },
     {
-     "t": 208.18,
+     "t": 238.99,
      "name": "Eola-Amity Hills",
      "map": "map-willamette",
      "point": "eola"
     },
     {
-     "t": 214.27,
+     "t": 246.41,
      "name": "Van Duzer Corridor",
      "map": "map-willamette",
      "point": "vanduzer"
     },
     {
-     "t": 218.97,
+     "t": 252.81,
      "name": "Yakima Valley",
      "map": "map-washington",
      "point": "yakima"
     },
     {
-     "t": 222.78,
+     "t": 257.23,
      "name": "Red Mountain",
      "map": "map-washington",
      "point": "redmountain"
     },
     {
-     "t": 224.92,
+     "t": 259.8,
      "name": "Walla Walla Valley",
      "map": "map-washington",
      "point": "wallawalla"
     },
     {
-     "t": 228.59,
+     "t": 264.33,
      "name": "Rocks District",
      "map": "map-washington",
      "point": "rocks"
     },
     {
-     "t": 243.69,
+     "t": 282.93,
      "name": "Cayuga Lake",
      "map": "map-newyork",
      "point": "cayuga"
     },
     {
-     "t": 244.55,
+     "t": 284.36,
      "name": "Seneca Lake",
      "map": "map-newyork",
      "point": "seneca"
@@ -13404,357 +13404,357 @@
    "country": "Advanced · The details",
    "art": "terroir-au-05",
    "video": "essays/adv-south.mp4",
-   "duration": 255.62,
+   "duration": 301.03,
    "free": false,
    "cues": [
     {
-     "s": 1.33,
-     "e": 7.85,
+     "s": 0.38,
+     "e": 8.32,
      "t": "Let me take you south of the equator, where the harvest comes in March and"
     },
     {
-     "s": 7.85,
-     "e": 12.6,
+     "s": 8.32,
+     "e": 14.38,
      "t": "April, and where the details hide in zones, wards and parajes."
     },
     {
-     "s": 13.03,
-     "e": 14.52,
+     "s": 14.78,
+     "e": 16.68,
      "t": "We start in Australia."
     },
     {
-     "s": 14.52,
-     "e": 18.71,
+     "s": 17.1,
+     "e": 21.53,
      "t": "The map is built in three levels: zone, region and subregion."
     },
     {
-     "s": 18.82,
-     "e": 23.18,
+     "s": 21.96,
+     "e": 27.75,
      "t": "If a variety, a vintage or a region is on the label, at least eighty-five"
     },
     {
-     "s": 23.18,
-     "e": 27.59,
+     "s": 27.75,
+     "e": 33.93,
      "t": "percent must be true to it, and the Label Integrity Program checks the records"
     },
     {
-     "s": 27.59,
-     "e": 28.88,
+     "s": 33.93,
+     "e": 36.04,
      "t": "all the way back to the vineyard."
     },
     {
-     "s": 28.88,
-     "e": 33.73,
+     "s": 36.6,
+     "e": 42.17,
      "t": "In South Australia, the Barossa zone holds the warm Barossa Valley and the"
     },
     {
-     "s": 33.73,
-     "e": 35.59,
+     "s": 42.17,
+     "e": 44.86,
      "t": "higher, cooler Eden Valley."
     },
     {
-     "s": 35.59,
-     "e": 39.98,
+     "s": 44.86,
+     "e": 50.08,
      "t": "Eden Valley and the Clare Valley are the classic homes of dry Riesling."
     },
     {
-     "s": 40.31,
-     "e": 44.83,
+     "s": 50.51,
+     "e": 55.76,
      "t": "The Limestone Coast zone holds Coonawarra, Padthaway and Wrattonbully,"
     },
     {
-     "s": 44.83,
-     "e": 47.76,
+     "s": 55.94,
+     "e": 59.25,
      "t": "with red terra rossa soil over limestone."
     },
     {
-     "s": 47.76,
-     "e": 52.04,
+     "s": 59.31,
+     "e": 65.17,
      "t": "In New South Wales, the humid Hunter Valley makes a low-alcohol Semillon"
     },
     {
-     "s": 52.04,
-     "e": 53.35,
+     "s": 65.17,
+     "e": 66.55,
      "t": "that can age for decades."
     },
     {
-     "s": 53.35,
-     "e": 57.52,
+     "s": 66.55,
+     "e": 71.43,
      "t": "Around Melbourne, the Port Phillip zone gathers the Yarra Valley,"
     },
     {
-     "s": 57.52,
-     "e": 60.99,
+     "s": 71.5,
+     "e": 75.83,
      "t": "the Mornington Peninsula, Geelong and the Macedon Ranges."
     },
     {
-     "s": 60.99,
-     "e": 65.69,
+     "s": 76.07,
+     "e": 81.58,
      "t": "In North East Victoria, Rutherglen makes fortified Muscat from Brown Muscat,"
     },
     {
-     "s": 65.69,
-     "e": 70.37,
+     "s": 81.58,
+     "e": 86.57,
      "t": "in four levels: Rutherglen, Classic, Grand and Rare, and the Muscadelle"
     },
     {
-     "s": 70.37,
-     "e": 71.76,
+     "s": 86.57,
+     "e": 88.52,
      "t": "version is called Topaque."
     },
     {
-     "s": 71.76,
-     "e": 75.9,
+     "s": 89.33,
+     "e": 93.47,
      "t": "In Western Australia, Great Southern is the coolest corner,"
     },
     {
-     "s": 75.9,
-     "e": 78.64,
+     "s": 93.47,
+     "e": 96.91,
      "t": "with Frankland River and Mount Barker, known for Riesling."
     },
     {
-     "s": 78.64,
-     "e": 83.95,
+     "s": 96.91,
+     "e": 102.69,
      "t": "And Tasmania, the coolest state, is all about sparkling wine and Pinot Noir."
     },
     {
-     "s": 85.25,
-     "e": 86.01,
+     "s": 103.93,
+     "e": 104.66,
      "t": "Now New Zealand."
     },
     {
-     "s": 86.01,
-     "e": 90.26,
+     "s": 104.66,
+     "e": 110.07,
      "t": "Marlborough, at the northeast tip of the South Island, has three subregions:"
     },
     {
-     "s": 90.26,
-     "e": 93.2,
+     "s": 110.12,
+     "e": 114.44,
      "t": "the Wairau Valley, the Southern Valleys and the Awatere Valley."
     },
     {
-     "s": 93.2,
-     "e": 98.23,
+     "s": 114.45,
+     "e": 120.56,
      "t": "Awatere is higher, cooler, drier and windier, and its Sauvignon Blanc is more herbal."
     },
     {
-     "s": 98.23,
-     "e": 101.08,
+     "s": 120.56,
+     "e": 124.41,
      "t": "Cloudy Bay was founded there in 1985."
     },
     {
-     "s": 101.1,
-     "e": 105.16,
+     "s": 124.74,
+     "e": 129.39,
      "t": "In Central Otago, Gibbston is the highest and coolest subregion,"
     },
     {
-     "s": 105.16,
-     "e": 109.14,
+     "s": 129.39,
+     "e": 133.71,
      "t": "Bannockburn and Bendigo are warmer, and Alexandra is the most southerly."
     },
     {
-     "s": 109.14,
-     "e": 110.47,
+     "s": 133.71,
+     "e": 136.2,
      "t": "Felton Road is in Bannockburn."
     },
     {
-     "s": 110.47,
-     "e": 116.01,
+     "s": 136.57,
+     "e": 142.59,
      "t": "In North Canterbury, Waipara grows Riesling and Pinot Noir on limestone and gravel."
     },
     {
-     "s": 116.34,
-     "e": 120.27,
+     "s": 143.13,
+     "e": 148.15,
      "t": "On the North Island, Martinborough, in the Wairarapa, is Pinot Noir country,"
     },
     {
-     "s": 120.27,
-     "e": 125.5,
+     "s": 148.32,
+     "e": 153.11,
      "t": "and in Hawke's Bay, the Gimblett Gravels give Syrah and Bordeaux blends."
     },
     {
-     "s": 125.95,
-     "e": 126.91,
+     "s": 154.0,
+     "e": 155.38,
      "t": "Let's cross to Chile."
     },
     {
-     "s": 126.91,
-     "e": 132.38,
+     "s": 155.38,
+     "e": 162.05,
      "t": "Since 2012, Chilean labels may add three words from east to west: Costa,"
     },
     {
-     "s": 132.38,
-     "e": 136.35,
+     "s": 162.05,
+     "e": 166.98,
      "t": "near the ocean, Entre Cordilleras, between the Coastal Range and the Andes,"
     },
     {
-     "s": 136.35,
-     "e": 138.71,
+     "s": 166.98,
+     "e": 169.02,
      "t": "and Andes, at the foot of the mountains."
     },
     {
-     "s": 138.71,
-     "e": 141.28,
+     "s": 169.02,
+     "e": 171.47,
      "t": "Pirque and Puente Alto are Andes."
     },
     {
-     "s": 141.6,
-     "e": 144.79,
+     "s": 172.28,
+     "e": 175.79,
      "t": "The north has Elqui and Limarí, in Coquimbo."
     },
     {
-     "s": 144.79,
-     "e": 149.72,
+     "s": 176.08,
+     "e": 181.34,
      "t": "The south has Itata and Bío-Bío, with old dry-farmed País and Cariñena,"
     },
     {
-     "s": 149.72,
-     "e": 152.44,
+     "s": 181.38,
+     "e": 183.25,
      "t": "and Maule is the largest region of all."
     },
     {
-     "s": 152.64,
-     "e": 156.99,
+     "s": 183.25,
+     "e": 189.47,
      "t": "And remember 1994, when Jean-Michel Boursiquot showed that much of Chile's"
     },
     {
-     "s": 156.99,
-     "e": 158.89,
+     "s": 189.47,
+     "e": 191.63,
      "t": "Merlot was really Carmenère."
     },
     {
-     "s": 159.46,
-     "e": 160.21,
+     "s": 192.76,
+     "e": 193.54,
      "t": "Now Argentina."
     },
     {
-     "s": 160.21,
-     "e": 166.29,
+     "s": 193.54,
+     "e": 200.27,
      "t": "It has only two DOCs: Luján de Cuyo and San Rafael, both in Mendoza."
     },
     {
-     "s": 166.29,
-     "e": 170.0,
+     "s": 200.73,
+     "e": 205.21,
      "t": "The Uco Valley holds the high parajes, like Paraje Altamira,"
     },
     {
-     "s": 170.0,
-     "e": 175.39,
+     "s": 205.21,
+     "e": 212.32,
      "t": "in San Carlos, recognized in 2013, where Zuccardi makes Finca Piedra Infinita,"
     },
     {
-     "s": 175.39,
-     "e": 180.27,
+     "s": 212.32,
+     "e": 218.25,
      "t": "and Gualtallary, in Tupungato, where Catena Zapata grows the Adrianna vineyard."
     },
     {
-     "s": 180.27,
-     "e": 186.25,
+     "s": 218.68,
+     "e": 224.39,
      "t": "In Salta, the Calchaquí Valleys and Cafayate have some of the highest vineyards in the world."
     },
     {
-     "s": 186.34,
-     "e": 191.33,
+     "s": 224.57,
+     "e": 229.75,
      "t": "Their white grape, Torrontés Riojano, is a natural cross of Muscat of Alexandria"
     },
     {
-     "s": 191.33,
-     "e": 192.76,
+     "s": 229.75,
+     "e": 231.34,
      "t": "and Criolla Chica."
     },
     {
-     "s": 192.8,
-     "e": 198.13,
+     "s": 231.83,
+     "e": 237.54,
      "t": "And in Patagonia, Neuquén, Río Negro and Chubut push wine far to the south."
     },
     {
-     "s": 198.37,
-     "e": 199.59,
+     "s": 238.09,
+     "e": 239.27,
      "t": "And finally South Africa."
     },
     {
-     "s": 199.59,
-     "e": 204.22,
+     "s": 239.27,
+     "e": 244.2,
      "t": "Constantia is the oldest wine area, the home of Vin de Constance,"
     },
     {
-     "s": 204.22,
-     "e": 208.28,
+     "s": 244.2,
+     "e": 248.45,
      "t": "from Muscat de Frontignan, made today by Klein Constantia."
     },
     {
-     "s": 208.53,
-     "e": 212.05,
+     "s": 248.59,
+     "e": 252.49,
      "t": "The Coastal Region holds Stellenbosch, Paarl and the Swartland,"
     },
     {
-     "s": 212.05,
-     "e": 214.87,
+     "s": 252.49,
+     "e": 256.21,
      "t": "famous for old-vine Chenin Blanc and Rhône varieties."
     },
     {
-     "s": 214.87,
-     "e": 219.23,
+     "s": 256.21,
+     "e": 261.61,
      "t": "In Walker Bay, the three Hemel-en-Aarde wards make Pinot Noir and Chardonnay,"
     },
     {
-     "s": 219.23,
-     "e": 221.49,
+     "s": 261.93,
+     "e": 263.99,
      "t": "where Hamilton Russell was the pioneer."
     },
     {
-     "s": 221.49,
-     "e": 225.2,
+     "s": 263.99,
+     "e": 268.48,
      "t": "Elgin, in the Overberg, is a cool, high apple valley."
     },
     {
-     "s": 225.2,
-     "e": 230.16,
+     "s": 268.5,
+     "e": 273.43,
      "t": "Simonsig's Kaapse Vonkel, in 1971, was the first Cap Classique."
     },
     {
-     "s": 230.16,
-     "e": 235.01,
+     "s": 273.43,
+     "e": 279.04,
      "t": "Pinotage is Pinot Noir crossed with Cinsaut, which was once called Hermitage."
     },
     {
-     "s": 235.44,
-     "e": 239.03,
+     "s": 279.12,
+     "e": 283.44,
      "t": "And the Old Vine Project gives a Certified Heritage Vineyards seal to vines"
     },
     {
-     "s": 239.03,
-     "e": 240.83,
+     "s": 283.44,
+     "e": 284.93,
      "t": "thirty-five years or older."
     },
     {
-     "s": 241.37,
-     "e": 242.94,
+     "s": 285.89,
+     "e": 288.15,
      "t": "So remember the south by its structure."
     },
     {
-     "s": 242.94,
-     "e": 244.46,
+     "s": 288.15,
+     "e": 289.87,
      "t": "Zones and regions in Australia."
     },
     {
-     "s": 244.46,
-     "e": 247.37,
+     "s": 289.87,
+     "e": 293.48,
      "t": "Costa, Entre Cordilleras and Andes in Chile."
     },
     {
-     "s": 247.37,
-     "e": 248.69,
+     "s": 293.48,
+     "e": 294.92,
      "t": "Parajes in Argentina."
     },
     {
-     "s": 248.69,
-     "e": 250.24,
+     "s": 294.92,
+     "e": 296.78,
      "t": "Wards in South Africa."
     },
     {
-     "s": 250.24,
-     "e": 255.11,
+     "s": 297.14,
+     "e": 300.81,
      "t": "Know the structure, and every name finds its place."
     }
    ],
@@ -13764,249 +13764,249 @@
      "title": "Introduction"
     },
     {
-     "t": 12.88,
+     "t": 14.63,
      "title": "Australia · Zone, region, subregion"
     },
     {
-     "t": 85.1,
+     "t": 103.78,
      "title": "New Zealand · Marlborough, Central Otago and the north"
     },
     {
-     "t": 125.8,
+     "t": 153.85,
      "title": "Chile · Costa, Entre Cordilleras, Andes"
     },
     {
-     "t": 159.31,
+     "t": 192.61,
      "title": "Argentina · Two DOCs and the high parajes"
     },
     {
-     "t": 198.22,
+     "t": 237.94,
      "title": "South Africa · Constantia to the Overberg"
     },
     {
-     "t": 241.22,
+     "t": 285.74,
      "title": "In closing"
     }
    ],
    "places": [
     {
-     "t": 32.5,
+     "t": 40.54,
      "name": "Barossa Valley",
      "map": "map-australia",
      "point": "barossa"
     },
     {
-     "t": 34.68,
+     "t": 43.45,
      "name": "Eden Valley",
      "map": "map-australia",
      "point": "eden"
     },
     {
-     "t": 36.57,
+     "t": 46.46,
      "name": "Clare Valley",
      "map": "map-australia",
      "point": "clare"
     },
     {
-     "t": 42.05,
+     "t": 52.5,
      "name": "Coonawarra",
      "map": "map-australia",
      "point": "coonawarra"
     },
     {
-     "t": 49.72,
+     "t": 61.98,
      "name": "Hunter Valley",
      "map": "map-australia",
      "point": "hunter"
     },
     {
-     "t": 56.33,
+     "t": 70.14,
      "name": "Yarra Valley",
      "map": "map-australia",
      "point": "yarra"
     },
     {
-     "t": 57.58,
+     "t": 71.57,
      "name": "Mornington Peninsula",
      "map": "map-australia",
      "point": "mornington"
     },
     {
-     "t": 58.9,
+     "t": 73.23,
      "name": "Geelong",
      "map": "map-australia",
      "point": "geelong"
     },
     {
-     "t": 62.73,
+     "t": 78.04,
      "name": "Rutherglen",
      "map": "map-australia",
      "point": "rutherglen"
     },
     {
-     "t": 73.84,
+     "t": 91.14,
      "name": "Great Southern",
      "map": "map-australia",
      "point": "greatsouthern"
     },
     {
-     "t": 78.74,
+     "t": 97.14,
      "name": "Tasmania",
      "map": "map-australia",
      "point": "tasmania"
     },
     {
-     "t": 86.01,
+     "t": 104.66,
      "name": "Marlborough",
      "map": "map-nz",
      "point": "marlborough"
     },
     {
-     "t": 90.34,
+     "t": 110.19,
      "name": "Wairau Valley",
      "map": "map-nz",
      "point": "wairau"
     },
     {
-     "t": 92.47,
+     "t": 112.93,
      "name": "Awatere Valley",
      "map": "map-nz",
      "point": "awatere"
     },
     {
-     "t": 101.2,
+     "t": 124.82,
      "name": "Central Otago",
      "map": "map-nz",
      "point": "centralotago"
     },
     {
-     "t": 112.24,
+     "t": 138.46,
      "name": "Waipara",
      "map": "map-nz",
      "point": "northcant"
     },
     {
-     "t": 117.35,
+     "t": 144.29,
      "name": "Martinborough",
      "map": "map-nz",
      "point": "martinborough"
     },
     {
-     "t": 122.33,
+     "t": 149.86,
      "name": "Gimblett Gravels",
      "map": "map-nz",
      "point": "gimblett"
     },
     {
-     "t": 138.71,
+     "t": 169.02,
      "name": "Pirque",
      "map": "map-chile",
      "point": "pirque"
     },
     {
-     "t": 142.26,
+     "t": 172.94,
      "name": "Elqui",
      "map": "map-chile",
      "point": "elqui"
     },
     {
-     "t": 142.77,
+     "t": 173.59,
      "name": "Limarí",
      "map": "map-chile",
      "point": "limari"
     },
     {
-     "t": 145.37,
+     "t": 176.64,
      "name": "Itata",
      "map": "map-chile",
      "point": "itata"
     },
     {
-     "t": 146.02,
+     "t": 177.4,
      "name": "Bío-Bío",
      "map": "map-chile",
      "point": "biobio"
     },
     {
-     "t": 149.85,
+     "t": 181.47,
      "name": "Maule",
      "map": "map-chile",
      "point": "maule"
     },
     {
-     "t": 162.71,
+     "t": 196.33,
      "name": "Luján de Cuyo",
      "map": "map-argentina",
      "point": "lujan"
     },
     {
-     "t": 163.71,
+     "t": 197.45,
      "name": "San Rafael",
      "map": "map-argentina",
      "point": "sanrafael"
     },
     {
-     "t": 170.09,
+     "t": 205.29,
      "name": "San Carlos",
      "map": "map-argentina",
      "point": "sancarlos"
     },
     {
-     "t": 176.85,
+     "t": 213.7,
      "name": "Tupungato",
      "map": "map-argentina",
      "point": "tupungato"
     },
     {
-     "t": 182.88,
+     "t": 221.1,
      "name": "Cafayate",
      "map": "map-argentina",
      "point": "cafayate"
     },
     {
-     "t": 193.91,
+     "t": 233.0,
      "name": "Neuquén",
      "map": "map-argentina",
      "point": "neuquen"
     },
     {
-     "t": 194.65,
+     "t": 233.79,
      "name": "Río Negro",
      "map": "map-argentina",
      "point": "rionegro"
     },
     {
-     "t": 199.59,
+     "t": 239.27,
      "name": "Constantia",
      "map": "map-cape",
      "point": "constantia"
     },
     {
-     "t": 209.64,
+     "t": 249.77,
      "name": "Stellenbosch",
      "map": "map-cape",
      "point": "stellenbosch"
     },
     {
-     "t": 210.45,
+     "t": 250.81,
      "name": "Paarl",
      "map": "map-cape",
      "point": "paarl"
     },
     {
-     "t": 211.11,
+     "t": 251.35,
      "name": "Swartland",
      "map": "map-cape",
      "point": "swartland"
     },
     {
-     "t": 214.93,
+     "t": 256.34,
      "name": "Walker Bay",
      "map": "map-cape",
      "point": "walkerbay"
     },
     {
-     "t": 221.49,
+     "t": 263.99,
      "name": "Elgin",
      "map": "map-cape",
      "point": "elgin"
