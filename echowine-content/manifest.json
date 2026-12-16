@@ -1,9 +1,9 @@
 {
- "version": 2026121503,
+ "version": 2026121504,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121503.json",
- "sha256": "c5d8e9dd4ee01323cc5cbb62d103d26545e787b166e6d4a4a2d79742a9e6114d",
- "bytes": 6566630,
+ "curriculum": "curriculum-2026121504.json",
+ "sha256": "b34dc2f840380b16e80e1c99b7208f10a04817d228c54d3305774fd2daab8afa",
+ "bytes": 6596826,
  "essays": "essays.json",
- "notes": "Closest-to pack (Advanced): 35 relative-geography questions across the Loire, Burgundy, Chablis, Rhône, Bordeaux, Piedmont, Mosel, Rheingau, Douro, Beaujolais, Mâconnais, Rioja, Napa, Champagne, Alsace and Tuscany, computed from the app's map coordinates. Includes the Compare & Rank pack and the 15 Dec corrections."
+ "notes": "Geography pack 2 (Advanced): 43 questions on direction (furthest north, south, east or west, from map coordinates), river banks, upstream order and which river, across France, Italy, Germany, Spain, Portugal, Austria and Hungary. Includes the closest-to and Compare & Rank packs."
 }
