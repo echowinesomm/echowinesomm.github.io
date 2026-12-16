@@ -1,9 +1,9 @@
 {
- "version": 2026121601,
+ "version": 2026121602,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121601.json",
- "sha256": "63c625401dfb8bd4d96fd5122d09dd2d90c6bebf29276e2ab3c3a796e9085eb1",
- "bytes": 6597268,
+ "curriculum": "curriculum-2026121602.json",
+ "sha256": "7e10836640ab52e9a482a68f2a40ced20a61e6516b216ffbb6670ed169f96a54",
+ "bytes": 6758225,
  "essays": "essays.json",
- "notes": "Correction: Ugni Blanc covers about 98% of the Cognac vineyard; it is not a legal minimum. Includes the geography, closest-to and Compare & Rank packs."
+ "notes": "Label Lab pack: 244 Advanced producer questions (theory and origin) for 143 benchmark wines, text only."
 }
