@@ -1,9 +1,9 @@
 {
- "version": 2026121501,
+ "version": 2026121502,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121501.json",
- "sha256": "76447bb8a2e5a9a3dcdd9d30aded4bbe3c27eb1600e36ea44ae51f612c9ef2cf",
- "bytes": 6512275,
+ "curriculum": "curriculum-2026121502.json",
+ "sha256": "8e79b7f283273ea021940209bb99f5fe99715f7391964e340847abf8d4556c1e",
+ "bytes": 6541842,
  "essays": "essays.json",
- "notes": "Corrections: Chianti Classico Gran Selezione's 90% Sangiovese rule applies from the 2027 vintage (approved in 2021); vintage Champagne needs 36 months from tirage, at least 12 on the lees. Includes the Italy, Germany and France packs."
+ "notes": "Compare & Rank pack (Advanced): 34 comparison questions and 11 ranking drills across regions (Sangiovese minimums, ageing in total, wood and lees, residual sugar, grand cru counts, Rhône crus, vintages, label rules, latitude, odd one out). Rhône cru item updated for Laudun (2024). Includes the 15 Dec corrections."
 }
