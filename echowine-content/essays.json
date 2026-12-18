@@ -1,5 +1,5 @@
 {
- "version": 2026121504,
+ "version": 2026121801,
  "essays": [
   {
    "id": "burgundy",
@@ -10922,7 +10922,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-fr-06",
-   "video": "essays/adv-france.mp4",
+   "video": "essays/adv-france-v2.mp4",
    "duration": 261.42,
    "free": false,
    "cues": [
@@ -11387,7 +11387,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-it-05",
-   "video": "essays/adv-italy.mp4",
+   "video": "essays/adv-italy-v2.mp4",
    "duration": 275.26,
    "free": false,
    "cues": [
@@ -11913,7 +11913,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-es-07",
-   "video": "essays/adv-iberia.mp4",
+   "video": "essays/adv-iberia-v2.mp4",
    "duration": 261.82,
    "free": false,
    "cues": [
@@ -12378,7 +12378,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-de-05",
-   "video": "essays/adv-germanic.mp4",
+   "video": "essays/adv-germanic-v2.mp4",
    "duration": 271.91,
    "free": false,
    "cues": [
@@ -12869,7 +12869,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-sv-05",
-   "video": "essays/adv-usa.mp4",
+   "video": "essays/adv-usa-v2.mp4",
    "duration": 305.51,
    "free": false,
    "cues": [
@@ -13403,7 +13403,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "terroir-au-05",
-   "video": "essays/adv-south.mp4",
+   "video": "essays/adv-south-v2.mp4",
    "duration": 301.03,
    "free": false,
    "cues": [
@@ -14019,7 +14019,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "viticulture",
-   "video": "essays/adv-viticulture.mp4",
+   "video": "essays/adv-viticulture-v2.mp4",
    "duration": 309.91,
    "free": false,
    "cues": [
@@ -14434,7 +14434,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "winemaking",
-   "video": "essays/adv-winemaking.mp4",
+   "video": "essays/adv-winemaking-v2.mp4",
    "duration": 294.96,
    "free": false,
    "cues": [
@@ -14838,7 +14838,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "vintages",
-   "video": "essays/adv-vintages.mp4",
+   "video": "essays/adv-vintages-v2.mp4",
    "duration": 322.12,
    "free": false,
    "cues": [
@@ -15238,7 +15238,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "laws",
-   "video": "essays/adv-laws.mp4",
+   "video": "essays/adv-laws-v2.mp4",
    "duration": 260.72,
    "free": false,
    "cues": [
@@ -15594,7 +15594,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "fortified",
-   "video": "essays/adv-fortified.mp4",
+   "video": "essays/adv-fortified-v2.mp4",
    "duration": 289.18,
    "free": false,
    "cues": [
@@ -15985,7 +15985,7 @@
    "subtitle": "The Advanced spoken essay",
    "country": "Advanced · The details",
    "art": "sparkling",
-   "video": "essays/adv-sparkling.mp4",
+   "video": "essays/adv-sparkling-v2.mp4",
    "duration": 267.01,
    "free": false,
    "cues": [
