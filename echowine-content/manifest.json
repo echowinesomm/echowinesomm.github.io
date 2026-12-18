@@ -1,9 +1,9 @@
 {
- "version": 2026121602,
+ "version": 2026121801,
  "minApp": "1.6",
- "curriculum": "curriculum-2026121602.json",
- "sha256": "7e10836640ab52e9a482a68f2a40ced20a61e6516b216ffbb6670ed169f96a54",
- "bytes": 6758225,
+ "curriculum": "curriculum-2026121801.json",
+ "sha256": "1b515f821464057d6bfb72ec48b3e2b0639d34abba3f34867cd5b5656df656c3",
+ "bytes": 7021674,
  "essays": "essays.json",
- "notes": "Label Lab pack: 244 Advanced producer questions (theory and origin) for 143 benchmark wines, text only."
+ "notes": "Merged: the 1.6 bundled content (Loire, South-West, Italy, Sonoma, labels, châteaux, history, people, vintages; 744 wine cards) plus Compare & Rank, closest-to, geography 2, Label Lab and the audit corrections."
 }
